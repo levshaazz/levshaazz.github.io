@@ -6,8 +6,8 @@
    Task types (data-type on each [data-exam-q]):
      single  radios;        data-correct = index of the right option
      multi   checkboxes;    data-correct = comma-separated indices, order ignored
-     text    text input;    data-answers = JSON list of accepted spellings (normalized)
-     number  text input;    data-answer = number, data-tol = absolute tolerance */
+     diagram select lists;  data-correct = index of the right label, per gap
+     text    text input;    data-answers = JSON list of accepted spellings (normalized) */
 (function () {
   "use strict";
 
@@ -16,12 +16,6 @@
   function normalize(value) {
     return String(value == null ? "" : value).toLowerCase().replace(/ё/g, "е")
       .replace(/[.,;:!?"'«»()[\]]/g, " ").replace(/\s+/g, " ").trim();
-  }
-  function parseNumber(value) {
-    return Number(String(value == null ? "" : value).replace(/[\s\u00a0\u202f]/g, "").replace(",", "."));
-  }
-  function formatNumber(n) {
-    return Number.isInteger(n) ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0") : String(Math.round(n * 100) / 100);
   }
 
   // → { right: boolean|null, answer: string } — null means "no answer given".
@@ -34,18 +28,24 @@
       var letters = correct.map(function (i) { return LETTERS.charAt(i); }).join(", ");
       return { right: picked.length ? same : null, answer: letters };
     }
+    if (type === "diagram") {
+      // One list per gap, in the order of the gap numbers; a gap left on the
+      // placeholder is null. Every gap must be right.
+      var picks = [].slice.call(q.querySelectorAll("select")).map(function (s) { return s.value === "" ? null : Number(s.value); });
+      var right = q.dataset.correct.split(",").map(Number);
+      var shown = right.map(function (i, n) { return (n + 1) + " → " + LETTERS.charAt(i); }).join(", ");
+      if (picks.every(function (p) { return p === null; })) return { right: null, answer: shown };
+      return { right: picks.length === right.length && picks.every(function (p, n) { return p === right[n]; }), answer: shown };
+    }
     var input = q.querySelector("input");
     var raw = input ? input.value : "";
     if (type === "text") {
       var wanted = JSON.parse(q.dataset.answers);
       var hit = wanted.indexOf(normalize(raw));
+      // A remark in brackets is not part of the answer: "таблица блоков (block table)" is the same term.
+      if (hit === -1) hit = wanted.indexOf(normalize(String(raw).replace(/[（(][^()]*[)）]/g, " ")));
       var shown = q.dataset.shown ? JSON.parse(q.dataset.shown) : null;
       return { right: raw.trim() ? hit !== -1 : null, answer: shown ? (shown[document.documentElement.lang === "ru" ? "ru" : "en"] || shown.en) : wanted[0] };
-    }
-    if (type === "number") {
-      var expected = Number(q.dataset.answer), tol = Number(q.dataset.tol || 0), value = parseNumber(raw);
-      var ok = raw.trim() !== "" && Number.isFinite(value) && Math.abs(value - expected) <= tol;
-      return { right: raw.trim() ? ok : null, answer: formatNumber(expected) + (q.dataset.unit || "") };
     }
     return { right: null, answer: "" };
   }
@@ -79,6 +79,7 @@
       q.querySelectorAll("input[type=radio], input[type=checkbox]").forEach(function (input) { input.checked = false; });
       var typed = q.querySelector(".exam-input");
       if (typed) typed.value = "";
+      q.querySelectorAll("select").forEach(function (list) { list.value = ""; });
       delete q.dataset.state;
       q.querySelector("[data-verdict]").textContent = "";
       q.querySelector("[data-explain]").hidden = true;
