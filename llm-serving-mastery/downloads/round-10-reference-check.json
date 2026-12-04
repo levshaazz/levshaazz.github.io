@@ -1,0 +1,29 @@
+{
+  "schema": "round10-reference-check-v1",
+  "round": 10,
+  "date_msk": "2026-12-05",
+  "accepted": false,
+  "announced_thresholds_sha256": "1867d91e56b2c8658cb440b9a9cb2fc4da125923d27e2221b50f1764727d7662",
+  "quality": {
+    "gsm8k": 0.555,
+    "ifeval": 0.595,
+    "mmlu_pro": 0.4286
+  },
+  "window_s": 60,
+  "window_good": 807,
+  "goodput": 13.45,
+  "buckets": {
+    "512": {
+      "attempted": 605,
+      "visible": 605,
+      "slo": 605,
+      "errors": 0
+    },
+    "1536": {
+      "attempted": 202,
+      "visible": 202,
+      "slo": 202,
+      "errors": 0
+    }
+  }
+}

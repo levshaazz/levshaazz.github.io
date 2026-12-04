@@ -1,7 +1,7 @@
 {
   "schema": "round10-thresholds-v6",
   "round": 10,
-  "reference_status": "pending",
+  "reference_status": "not_qualified",
   "config_version": 6,
   "quality_gates": {
     "gsm8k": 0.57,
