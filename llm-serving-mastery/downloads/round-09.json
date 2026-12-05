@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-04T23:51:45.551Z",
+  "reviewed_at": "2026-12-05T00:19:03.002Z",
   "round": 9,
   "rows": [
     {
@@ -213,18 +213,18 @@
       "student": "mishin-mikhail"
     },
     {
-      "S": null,
-      "cleared": null,
+      "S": 0,
+      "cleared": false,
       "goodput": null,
-      "mark": null,
+      "mark": 0,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": false,
+      "points": 0,
       "rank": null,
       "reason_codes": [
-        "pending"
+        "startup"
       ],
-      "status": "pending_measurement",
+      "status": "student_failure",
       "student": "osmanof"
     },
     {
@@ -243,18 +243,18 @@
       "student": "pixel4lex"
     },
     {
-      "S": null,
-      "cleared": null,
+      "S": 0,
+      "cleared": false,
       "goodput": null,
-      "mark": null,
+      "mark": 0,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": false,
+      "points": 0,
       "rank": null,
       "reason_codes": [
-        "pending"
+        "startup"
       ],
-      "status": "pending_measurement",
+      "status": "student_failure",
       "student": "Relator-001"
     },
     {

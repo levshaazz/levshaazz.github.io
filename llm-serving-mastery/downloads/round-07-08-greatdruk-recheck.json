@@ -1,0 +1,46 @@
+{
+  "schema": "round07-08-technical-recheck-v1",
+  "rounds": [
+    7,
+    8
+  ],
+  "student": "GreatDruk",
+  "date_msk": "2026-12-05",
+  "assessment": "technical_only",
+  "runs": 1,
+  "same_submission_and_profile": true,
+  "quality": {
+    "gsm8k": 0.93,
+    "ifeval": 0.935,
+    "mmlu_pro": 1
+  },
+  "load": {
+    "32": {
+      "output_tok_s": 5687.37,
+      "ttft_p95_s": 0.3364
+    },
+    "64": {
+      "output_tok_s": 9050.53,
+      "ttft_p95_s": 0.2398
+    }
+  },
+  "control": {
+    "probes": 16,
+    "required_minimum_tokens": 243,
+    "short_outputs": 0,
+    "observed_minimum_tokens": 244,
+    "similarity_mean": 0.904
+  },
+  "participation_awards": [
+    {
+      "round": 7,
+      "mark": 5,
+      "points": 4
+    },
+    {
+      "round": 8,
+      "mark": 5,
+      "points": 4
+    }
+  ]
+}

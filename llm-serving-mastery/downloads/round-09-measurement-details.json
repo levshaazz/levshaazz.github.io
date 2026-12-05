@@ -1,0 +1,247 @@
+{
+  "schema": "round09-measurement-details-v6",
+  "round": 9,
+  "snapshot_at": "2026-12-04T23:06:14.170Z",
+  "reviewed_at": "2026-12-05T00:19:03.002Z",
+  "results_sha256": "ac3500c068d6f61fb2cbcad5847ac52d7c653870e98494f199a61842eac78345",
+  "rows": [
+    {
+      "student": "Ar2rito",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "Arinapakalova",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "Corbonat",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "no_tag"
+      ]
+    },
+    {
+      "student": "dh-lakpazhap",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "ext11n7",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "Frill13",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "GreatDruk",
+      "quality": {
+        "gsm8k": 0.925,
+        "ifeval": 0.96,
+        "mmlu_pro": 1
+      },
+      "mixed": {
+        "short": {
+          "attempted": 1200,
+          "visible": 1067,
+          "slo": 1067,
+          "errors": 0
+        },
+        "long": {
+          "attempted": 400,
+          "visible": 353,
+          "slo": 353,
+          "errors": 0
+        },
+        "window_good": 1420,
+        "window_completions": 1600
+      },
+      "reason_codes": [
+        "mixed_visible"
+      ]
+    },
+    {
+      "student": "Impuls3gg",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "klesov-labs",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "KsAKarpeeva73",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "access"
+      ]
+    },
+    {
+      "student": "leva-b",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "startup"
+      ]
+    },
+    {
+      "student": "LLM-erving-mastery",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "milterr-llm-serving",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "mishin-mikhail",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "osmanof",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "startup"
+      ]
+    },
+    {
+      "student": "pixel4lex",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "Relator-001",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "startup"
+      ]
+    },
+    {
+      "student": "RenRGaming",
+      "quality": {
+        "gsm8k": 0.555,
+        "ifeval": 0.64,
+        "mmlu_pro": 0.4071
+      },
+      "mixed": {
+        "short": {
+          "attempted": 453,
+          "visible": 453,
+          "slo": 453,
+          "errors": 0
+        },
+        "long": {
+          "attempted": 150,
+          "visible": 150,
+          "slo": 150,
+          "errors": 0
+        },
+        "window_good": 602,
+        "window_completions": 603
+      },
+      "reason_codes": [
+        "quality_gsm8k"
+      ]
+    },
+    {
+      "student": "revlze",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "SannyKary",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "savov-labs",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "shishechka-6",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "somepatt-study",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "z0sh22",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    },
+    {
+      "student": "zv3zdochka",
+      "quality": null,
+      "mixed": null,
+      "reason_codes": [
+        "pending"
+      ]
+    }
+  ]
+}
