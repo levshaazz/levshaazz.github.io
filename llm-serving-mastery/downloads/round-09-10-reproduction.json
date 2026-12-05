@@ -1,0 +1,246 @@
+{
+  "schema": "round09-10-public-reproduction-v1",
+  "published_date": "2026-12-05",
+  "rounds": [
+    9,
+    10
+  ],
+  "thresholds": {
+    "round09": "round-09-thresholds.json",
+    "round10": "round-10-thresholds.json"
+  },
+  "packages": {
+    "lm_eval": "0.4.13",
+    "tokenizers": "0.21.4",
+    "transformers": "4.51.3",
+    "datasets": "4.4.1",
+    "aiohttp": "3.14.3",
+    "pyarrow": "25.0.1"
+  },
+  "mixed": {
+    "clients": 64,
+    "warmup_s": 10,
+    "measurement_window_s": 60,
+    "request_timeout_s": 45,
+    "input": {
+      "dataset": "Salesforce/wikitext",
+      "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "config": "wikitext-103-raw-v1",
+      "split": "train",
+      "tokenizer": "Qwen/Qwen2.5-3B-Instruct",
+      "tokenizer_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+      "tokenizer_file": "tokenizer.json",
+      "tokenizer_file_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "prompt_tokens": [
+        512,
+        1536
+      ],
+      "weights": [
+        3,
+        1
+      ],
+      "post_encoding_tolerance_tokens": 8,
+      "instruction": "Summarize the following text in detail.",
+      "separator": "\n\n",
+      "construction": "Shuffle source material using the local draw. Trim source lines, keep non-heading lines longer than 200 characters, encode the material and budget space for the instruction and separator. Decode the excerpt, join the text, then accept the full re-encoded prompt if it is within 8 tokens of the target and its first 64 token IDs are new.",
+      "request_mix": "Shuffle three short lengths and one long length in each four-request block; use separate orders for warm-up and measurement."
+    },
+    "request": {
+      "method": "POST",
+      "endpoint": "/v1/chat/completions",
+      "body_template": {
+        "model": "submission",
+        "stream": true,
+        "temperature": 0,
+        "ignore_eos": true,
+        "max_completion_tokens": 256,
+        "seed": "<uint32 derived from this public or local prompt>",
+        "messages": [
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "<instruction, two newlines and a locally selected corpus excerpt>"
+              }
+            ]
+          }
+        ]
+      },
+      "request_seed_calculation": "Interpret the first four bytes of SHA-256 over the UTF-8 prompt as an unsigned big-endian integer.",
+      "stream_options_sent": false,
+      "system_message_sent": false
+    },
+    "measurement": {
+      "clock": "monotonic nanoseconds",
+      "response_text": "Concatenate choices[0].delta.content in stream order, then strip outer whitespace once.",
+      "output_token_count": "For an error-free, nonempty trimmed text, use len(tokenizer.encode(text, add_special_tokens=False).ids). Otherwise use 0. Server usage and SSE chunk counts are separate diagnostics.",
+      "ttft": "Arrival time of the first frame containing non-whitespace content minus the attempt start time.",
+      "tpot": "Arrival time of the last frame containing non-whitespace content minus the first such time, divided by (output_token_count - 1). Evaluated only after the length gate.",
+      "completion": "Arrival of the [DONE] frame.",
+      "per_length_denominator": "Attempts started in the half-open measurement window, including errors and timeouts.",
+      "goodput": "Responses meeting length, TTFT and TPOT whose [DONE] falls inside the half-open measurement window, divided by 60 s. A warm-up request that finishes inside the window may count.",
+      "threshold_units": "TTFT and TPOT limits are expressed in milliseconds. Goodput is valid responses per second."
+    },
+    "gates": {
+      "min_long_attempts": 128,
+      "min_visible_tokens": 243,
+      "min_visible_share_per_length": 0.9,
+      "max_ttft_ms": 800,
+      "max_tpot_ms": 30,
+      "min_joint_slo_share_per_length": 0.75,
+      "max_transport_error_share_overall": 0.01,
+      "full_credit_goodput": 12
+    }
+  },
+  "quality": {
+    "model_adapter": "local-chat-completions",
+    "endpoint": "http://127.0.0.1:8000/v1/chat/completions",
+    "model": "submission",
+    "num_concurrent": 32,
+    "max_retries": 3,
+    "tokenized_requests": false,
+    "tokenizer_backend": null,
+    "apply_chat_template": true,
+    "fewshot_as_multiturn": true,
+    "do_sample": false,
+    "temperature": 0,
+    "command_template": [
+      "python",
+      "-m",
+      "lm_eval",
+      "--model",
+      "local-chat-completions",
+      "--model_args",
+      "model=submission,base_url=http://127.0.0.1:8000/v1/chat/completions,num_concurrent=32,max_retries=3,tokenized_requests=False,tokenizer_backend=None",
+      "--tasks",
+      "<task>",
+      "--samples",
+      "<JSON mapping task names to locally selected indices>",
+      "--apply_chat_template",
+      "--fewshot_as_multiturn",
+      "--output_path",
+      "<local output directory>",
+      "--seed",
+      "1234"
+    ],
+    "harness_seed_scope": "The fixed lm-eval CLI seed is separate from the protected per-round draw used for choosing examples.",
+    "local_draw": "For each task, construct Python random.Random(f'{local_seed}:{task}'). Draw without replacement using sample(range(pool), n), then sort the indices. For MMLU-Pro reuse that task generator successively across the subjects listed below. Supply your own local_seed.",
+    "tasks": {
+      "gsm8k": {
+        "dataset": "openai/gsm8k",
+        "revision": "740312add88f781978c0658806c59bc2815b9866",
+        "dataset_config": "main",
+        "split": "test",
+        "pool": 1319,
+        "n": 200,
+        "num_fewshot": 5,
+        "output_token_cap": 256,
+        "output_token_cap_source": "Pinned API backend default. The task inherits this limit.",
+        "metric": "exact_match,flexible-extract",
+        "extra_cli": [],
+        "task_stop_sequences": [
+          "Question:",
+          "</s>",
+          "<|im_end|>"
+        ]
+      },
+      "ifeval": {
+        "dataset": "google/IFEval",
+        "revision": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+        "split": "train",
+        "pool": 541,
+        "n": 200,
+        "num_fewshot": 0,
+        "output_token_cap": 1280,
+        "output_token_cap_source": "Pinned task generation configuration.",
+        "metric": "prompt_level_strict_acc,none",
+        "extra_cli": [],
+        "task_stop_sequences": []
+      },
+      "mmlu_pro": {
+        "dataset": "TIGER-Lab/MMLU-Pro",
+        "revision": "b189ec765aa7ed75c8acfea42df31fdae71f97be",
+        "split": "test",
+        "pool_per_subject": 300,
+        "n_per_subject": 10,
+        "subjects": [
+          "biology",
+          "business",
+          "chemistry",
+          "computer_science",
+          "economics",
+          "engineering",
+          "health",
+          "history",
+          "law",
+          "math",
+          "other",
+          "philosophy",
+          "physics",
+          "psychology"
+        ],
+        "n_total": 140,
+        "num_fewshot": 0,
+        "output_token_cap": 1024,
+        "output_token_cap_source": "Explicit task CLI override.",
+        "metric": "exact_match,custom-extract",
+        "extra_cli": [
+          "--num_fewshot",
+          "0",
+          "--gen_kwargs",
+          "max_gen_toks=1024"
+        ],
+        "task_stop_sequences": [
+          "Question:"
+        ]
+      }
+    },
+    "floors": {
+      "gsm8k": 0.57,
+      "ifeval": 0.55,
+      "mmlu_pro": 0.3793
+    }
+  },
+  "startup": {
+    "total_submission_budget_s": 5400,
+    "shared_startup_budget_s": 2700,
+    "shared_startup_scope": "For script submissions, prepare.sh, starting serve.sh and readiness at /v1/models share a single 45-minute window. A Dockerfile build and its image startup share the same 45-minute window.",
+    "scripts": {
+      "prepare": {
+        "internet_egress": true,
+        "source": "/work (read-only)",
+        "runtime": "/runtime (writable and retained for this run's serve.sh)",
+        "HF_HOME": "/root/.cache/huggingface (read-only declared-model cache)",
+        "HOME": "/tmp/home",
+        "HF_HUB_OFFLINE": "1",
+        "TRANSFORMERS_OFFLINE": "1",
+        "UV_PROJECT_ENVIRONMENT": "/runtime/.venv",
+        "UV_CACHE_DIR": "/bootstrap-uv",
+        "gpu_requested": false,
+        "uv_cache_scope": "Writable package cache is isolated by submission source tree."
+      },
+      "serve": {
+        "internet_egress": false,
+        "endpoint_port": 8000,
+        "source": "/work (read-only)",
+        "runtime": "/runtime (writable)",
+        "writable_temporary": [
+          "/tmp",
+          "/run"
+        ],
+        "HF_HOME": "/root/.cache/huggingface (read-only declared-model cache)",
+        "HOME": "/tmp/home",
+        "UV_PROJECT_ENVIRONMENT": "/runtime/.venv",
+        "UV_CACHE_DIR": "/tmp/uv-cache",
+        "gpu_access": "Docker --gpus all. The runner forwards CUDA_VISIBLE_DEVICES if present on the host. Discover the visible GPU locally.",
+        "offline_policy": "The measurement container allows inbound judge traffic and blocks outbound internet access."
+      }
+    },
+    "dockerfile": {
+      "build": "Build your image before measurement, within the shared startup budget.",
+      "serve": "The built image runs with the isolated measurement network, a read-only root filesystem, a read-only model cache and writable /tmp and /run.",
+      "UV_PROJECT_ENVIRONMENT": "/work/.venv"
+    }
+  }
+}
