@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-05T00:56:02.525Z",
+  "reviewed_at": "2026-12-05T01:24:14.306Z",
   "round": 9,
   "rows": [
     {
@@ -181,18 +181,16 @@
       "student": "LLM-erving-mastery"
     },
     {
-      "S": null,
-      "cleared": null,
-      "goodput": null,
-      "mark": null,
+      "S": 12.8,
+      "cleared": true,
+      "goodput": 12.8,
+      "mark": 5,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": true,
+      "points": 4,
       "rank": null,
-      "reason_codes": [
-        "pending"
-      ],
-      "status": "pending_measurement",
+      "reason_codes": [],
+      "status": "measured",
       "student": "milterr-llm-serving"
     },
     {

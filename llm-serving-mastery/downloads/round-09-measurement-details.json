@@ -2,8 +2,8 @@
   "schema": "round09-measurement-details-v6",
   "round": 9,
   "snapshot_at": "2026-12-04T23:06:14.170Z",
-  "reviewed_at": "2026-12-05T00:56:02.525Z",
-  "results_sha256": "f84b96aca3439a43cf1ab46a78cd8b6b3126b59a09e59f958520c74cf74a6e04",
+  "reviewed_at": "2026-12-05T01:24:14.306Z",
+  "results_sha256": "398c01986fb6ecff5da0aa7ade26d90a1a663634e8892ef414b8d5cf350f171c",
   "rows": [
     {
       "student": "Ar2rito",
@@ -139,11 +139,28 @@
     },
     {
       "student": "milterr-llm-serving",
-      "quality": null,
-      "mixed": null,
-      "reason_codes": [
-        "pending"
-      ]
+      "quality": {
+        "gsm8k": 0.64,
+        "ifeval": 0.68,
+        "mmlu_pro": 0.4
+      },
+      "mixed": {
+        "short": {
+          "attempted": 576,
+          "visible": 576,
+          "slo": 576,
+          "errors": 0
+        },
+        "long": {
+          "attempted": 192,
+          "visible": 192,
+          "slo": 192,
+          "errors": 0
+        },
+        "window_good": 768,
+        "window_completions": 768
+      },
+      "reason_codes": []
     },
     {
       "student": "mishin-mikhail",

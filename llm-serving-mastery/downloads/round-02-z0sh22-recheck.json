@@ -1,0 +1,35 @@
+{
+  "schema": "round-score-appeal-result-v1",
+  "round": 2,
+  "student": "z0sh22",
+  "measured_at": "2026-12-05T01:16:12+00:00",
+  "passed": true,
+  "cleared": true,
+  "full_credit_S": 2505.2,
+  "measured_S": 2667.5676,
+  "quality": {
+    "gsm8k": 0.585,
+    "ifeval": 0.58,
+    "mmlu_pro": 0.4429
+  },
+  "load": {
+    "32": {
+      "output_tok_s": 2216.12,
+      "ttft_p95_s": 0.3447
+    },
+    "64": {
+      "output_tok_s": 3210.98,
+      "ttft_p95_s": 0.3532
+    }
+  },
+  "previous_award": {
+    "mark": 0,
+    "points": 0
+  },
+  "awarded": {
+    "mark": 5,
+    "points": 4,
+    "rank": null,
+    "overdrive": null
+  }
+}
