@@ -2,8 +2,8 @@
   "schema": "round09-measurement-details-v6",
   "round": 9,
   "snapshot_at": "2026-12-04T23:06:14.170Z",
-  "reviewed_at": "2026-12-05T01:40:48.832Z",
-  "results_sha256": "7ad83332f74841d6b487aa0ca2ff256b40f41d1ed03fe27f3f3d4cb04661545a",
+  "reviewed_at": "2026-12-05T02:50:07.377Z",
+  "results_sha256": "56b7c081ef026c5fc035477b265b6c41181e3e45b90c7c11c138ce9a5579faa9",
   "rows": [
     {
       "student": "Ar2rito",
@@ -18,7 +18,7 @@
       "quality": null,
       "mixed": null,
       "reason_codes": [
-        "pending"
+        "contract"
       ]
     },
     {
@@ -31,26 +31,83 @@
     },
     {
       "student": "dh-lakpazhap",
-      "quality": null,
-      "mixed": null,
+      "quality": {
+        "gsm8k": 0.55,
+        "ifeval": 0.595,
+        "mmlu_pro": 0.4
+      },
+      "mixed": {
+        "short": {
+          "attempted": 436,
+          "visible": 436,
+          "slo": 436,
+          "errors": 0
+        },
+        "long": {
+          "attempted": 145,
+          "visible": 145,
+          "slo": 145,
+          "errors": 0
+        },
+        "window_good": 576,
+        "window_completions": 581
+      },
       "reason_codes": [
-        "pending"
+        "quality_gsm8k"
       ]
     },
     {
       "student": "ext11n7",
-      "quality": null,
-      "mixed": null,
+      "quality": {
+        "gsm8k": 0.55,
+        "ifeval": 0.59,
+        "mmlu_pro": 0.3929
+      },
+      "mixed": {
+        "short": {
+          "attempted": 437,
+          "visible": 437,
+          "slo": 437,
+          "errors": 0
+        },
+        "long": {
+          "attempted": 145,
+          "visible": 145,
+          "slo": 145,
+          "errors": 0
+        },
+        "window_good": 576,
+        "window_completions": 582
+      },
       "reason_codes": [
-        "pending"
+        "quality_gsm8k"
       ]
     },
     {
       "student": "Frill13",
-      "quality": null,
-      "mixed": null,
+      "quality": {
+        "gsm8k": 0.545,
+        "ifeval": 0.6,
+        "mmlu_pro": 0.4143
+      },
+      "mixed": {
+        "short": {
+          "attempted": 432,
+          "visible": 432,
+          "slo": 432,
+          "errors": 0
+        },
+        "long": {
+          "attempted": 144,
+          "visible": 144,
+          "slo": 144,
+          "errors": 0
+        },
+        "window_good": 576,
+        "window_completions": 576
+      },
       "reason_codes": [
-        "pending"
+        "quality_gsm8k"
       ]
     },
     {
@@ -107,11 +164,28 @@
     },
     {
       "student": "klesov-labs",
-      "quality": null,
-      "mixed": null,
-      "reason_codes": [
-        "pending"
-      ]
+      "quality": {
+        "gsm8k": 0.57,
+        "ifeval": 0.595,
+        "mmlu_pro": 0.4143
+      },
+      "mixed": {
+        "short": {
+          "attempted": 659,
+          "visible": 659,
+          "slo": 659,
+          "errors": 0
+        },
+        "long": {
+          "attempted": 220,
+          "visible": 220,
+          "slo": 220,
+          "errors": 0
+        },
+        "window_good": 879,
+        "window_completions": 879
+      },
+      "reason_codes": []
     },
     {
       "student": "KsAKarpeeva73",
@@ -131,10 +205,29 @@
     },
     {
       "student": "LLM-erving-mastery",
-      "quality": null,
-      "mixed": null,
+      "quality": {
+        "gsm8k": 0.555,
+        "ifeval": 0.64,
+        "mmlu_pro": 0.4643
+      },
+      "mixed": {
+        "short": {
+          "attempted": 654,
+          "visible": 654,
+          "slo": 654,
+          "errors": 0
+        },
+        "long": {
+          "attempted": 218,
+          "visible": 218,
+          "slo": 218,
+          "errors": 0
+        },
+        "window_good": 872,
+        "window_completions": 872
+      },
       "reason_codes": [
-        "pending"
+        "quality_gsm8k"
       ]
     },
     {
@@ -297,18 +390,56 @@
     },
     {
       "student": "savov-labs",
-      "quality": null,
-      "mixed": null,
+      "quality": {
+        "gsm8k": 0.565,
+        "ifeval": 0.62,
+        "mmlu_pro": 0.4214
+      },
+      "mixed": {
+        "short": {
+          "attempted": 654,
+          "visible": 654,
+          "slo": 654,
+          "errors": 0
+        },
+        "long": {
+          "attempted": 218,
+          "visible": 218,
+          "slo": 218,
+          "errors": 0
+        },
+        "window_good": 872,
+        "window_completions": 872
+      },
       "reason_codes": [
-        "pending"
+        "quality_gsm8k"
       ]
     },
     {
       "student": "shishechka-6",
-      "quality": null,
-      "mixed": null,
+      "quality": {
+        "gsm8k": 0.545,
+        "ifeval": 0.59,
+        "mmlu_pro": 0.4143
+      },
+      "mixed": {
+        "short": {
+          "attempted": 435,
+          "visible": 435,
+          "slo": 435,
+          "errors": 0
+        },
+        "long": {
+          "attempted": 145,
+          "visible": 145,
+          "slo": 145,
+          "errors": 0
+        },
+        "window_good": 576,
+        "window_completions": 580
+      },
       "reason_codes": [
-        "pending"
+        "quality_gsm8k"
       ]
     },
     {
@@ -341,7 +472,7 @@
       "quality": null,
       "mixed": null,
       "reason_codes": [
-        "pending"
+        "prepare"
       ]
     },
     {
@@ -349,7 +480,7 @@
       "quality": null,
       "mixed": null,
       "reason_codes": [
-        "pending"
+        "startup"
       ]
     }
   ]

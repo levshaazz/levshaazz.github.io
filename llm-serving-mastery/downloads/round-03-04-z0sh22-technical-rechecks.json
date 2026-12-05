@@ -1,0 +1,73 @@
+{
+  "schema": "round03-04-technical-rechecks-v1",
+  "student": "z0sh22",
+  "assessment": "technical_only",
+  "checks": [
+    {
+      "round": 3,
+      "measured_at": "2026-12-05T01:52:48+00:00",
+      "reference_S": 2553.8139,
+      "full_credit_S": 2562.8,
+      "strict_reference_passed": false,
+      "student_gates_passed": true,
+      "measured_S": 2658.946,
+      "load": {
+        "32": {
+          "output_tok_s": 2203.52,
+          "ttft_p95_s": 0.2796,
+          "requests_ok": 317,
+          "requests_failed": 0
+        },
+        "64": {
+          "output_tok_s": 3208.5,
+          "ttft_p95_s": 0.3512,
+          "requests_ok": 381,
+          "requests_failed": 0
+        }
+      },
+      "quality": {
+        "gsm8k": 0.585,
+        "ifeval": 0.615,
+        "mmlu_pro": 0.4286
+      },
+      "previous_award": {
+        "mark": 0,
+        "points": 0
+      },
+      "new_award": null
+    },
+    {
+      "round": 4,
+      "measured_at": "2026-12-05T02:04:26+00:00",
+      "reference_S": 2618.1487,
+      "full_credit_S": 2623.6,
+      "strict_reference_passed": false,
+      "student_gates_passed": true,
+      "measured_S": 2658.9225,
+      "load": {
+        "32": {
+          "output_tok_s": 2203.9,
+          "ttft_p95_s": 0.3127,
+          "requests_ok": 316,
+          "requests_failed": 0
+        },
+        "64": {
+          "output_tok_s": 3207.89,
+          "ttft_p95_s": 0.3517,
+          "requests_ok": 381,
+          "requests_failed": 0
+        }
+      },
+      "quality": {
+        "gsm8k": 0.545,
+        "ifeval": 0.58,
+        "mmlu_pro": 0.4714
+      },
+      "previous_award": {
+        "mark": 0,
+        "points": 0
+      },
+      "new_award": null
+    }
+  ]
+}

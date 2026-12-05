@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-05T01:40:48.832Z",
+  "reviewed_at": "2026-12-05T02:50:07.377Z",
   "round": 9,
   "rows": [
     {
@@ -18,18 +18,18 @@
       "student": "Ar2rito"
     },
     {
-      "S": null,
-      "cleared": null,
+      "S": 0,
+      "cleared": false,
       "goodput": null,
-      "mark": null,
+      "mark": 0,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": false,
+      "points": 0,
       "rank": null,
       "reason_codes": [
-        "pending"
+        "contract"
       ],
-      "status": "pending_measurement",
+      "status": "student_failure",
       "student": "Arinapakalova"
     },
     {
@@ -48,48 +48,48 @@
       "student": "Corbonat"
     },
     {
-      "S": null,
-      "cleared": null,
-      "goodput": null,
-      "mark": null,
+      "S": 0,
+      "cleared": false,
+      "goodput": 9.6,
+      "mark": 0,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": false,
+      "points": 0,
       "rank": null,
       "reason_codes": [
-        "pending"
+        "quality_gsm8k"
       ],
-      "status": "pending_measurement",
+      "status": "measured",
       "student": "dh-lakpazhap"
     },
     {
-      "S": null,
-      "cleared": null,
-      "goodput": null,
-      "mark": null,
+      "S": 0,
+      "cleared": false,
+      "goodput": 9.6,
+      "mark": 0,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": false,
+      "points": 0,
       "rank": null,
       "reason_codes": [
-        "pending"
+        "quality_gsm8k"
       ],
-      "status": "pending_measurement",
+      "status": "measured",
       "student": "ext11n7"
     },
     {
-      "S": null,
-      "cleared": null,
-      "goodput": null,
-      "mark": null,
+      "S": 0,
+      "cleared": false,
+      "goodput": 9.6,
+      "mark": 0,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": false,
+      "points": 0,
       "rank": null,
       "reason_codes": [
-        "pending"
+        "quality_gsm8k"
       ],
-      "status": "pending_measurement",
+      "status": "measured",
       "student": "Frill13"
     },
     {
@@ -121,18 +121,16 @@
       "student": "Impuls3gg"
     },
     {
-      "S": null,
-      "cleared": null,
-      "goodput": null,
-      "mark": null,
+      "S": 14.65,
+      "cleared": true,
+      "goodput": 14.65,
+      "mark": 5,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": true,
+      "points": 4,
       "rank": null,
-      "reason_codes": [
-        "pending"
-      ],
-      "status": "pending_measurement",
+      "reason_codes": [],
+      "status": "measured",
       "student": "klesov-labs"
     },
     {
@@ -166,18 +164,18 @@
       "student": "leva-b"
     },
     {
-      "S": null,
-      "cleared": null,
-      "goodput": null,
-      "mark": null,
+      "S": 0,
+      "cleared": false,
+      "goodput": 14.5333,
+      "mark": 0,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": false,
+      "points": 0,
       "rank": null,
       "reason_codes": [
-        "pending"
+        "quality_gsm8k"
       ],
-      "status": "pending_measurement",
+      "status": "measured",
       "student": "LLM-erving-mastery"
     },
     {
@@ -300,33 +298,33 @@
       "student": "SannyKary"
     },
     {
-      "S": null,
-      "cleared": null,
-      "goodput": null,
-      "mark": null,
+      "S": 0,
+      "cleared": false,
+      "goodput": 14.5333,
+      "mark": 0,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": false,
+      "points": 0,
       "rank": null,
       "reason_codes": [
-        "pending"
+        "quality_gsm8k"
       ],
-      "status": "pending_measurement",
+      "status": "measured",
       "student": "savov-labs"
     },
     {
-      "S": null,
-      "cleared": null,
-      "goodput": null,
-      "mark": null,
+      "S": 0,
+      "cleared": false,
+      "goodput": 9.6,
+      "mark": 0,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": false,
+      "points": 0,
       "rank": null,
       "reason_codes": [
-        "pending"
+        "quality_gsm8k"
       ],
-      "status": "pending_measurement",
+      "status": "measured",
       "student": "shishechka-6"
     },
     {
@@ -343,33 +341,33 @@
       "student": "somepatt-study"
     },
     {
-      "S": null,
-      "cleared": null,
+      "S": 0,
+      "cleared": false,
       "goodput": null,
-      "mark": null,
+      "mark": 0,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": false,
+      "points": 0,
       "rank": null,
       "reason_codes": [
-        "pending"
+        "prepare"
       ],
-      "status": "pending_measurement",
+      "status": "student_failure",
       "student": "z0sh22"
     },
     {
-      "S": null,
-      "cleared": null,
+      "S": 0,
+      "cleared": false,
       "goodput": null,
-      "mark": null,
+      "mark": 0,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": false,
+      "points": 0,
       "rank": null,
       "reason_codes": [
-        "pending"
+        "startup"
       ],
-      "status": "pending_measurement",
+      "status": "student_failure",
       "student": "zv3zdochka"
     }
   ],
