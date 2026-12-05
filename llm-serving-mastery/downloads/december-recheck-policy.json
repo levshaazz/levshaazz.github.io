@@ -36,6 +36,7 @@
     "round03_both_december_submissions": "withdrawn_keep_3.99_course_points",
     "round04_later_submission": "withdrawn_keep_4_course_points",
     "round05_later_submission": "failed_length_gate",
+    "round05_third_late_submission": "outside_the_two_approved_rechecks_previous_3.99_retained",
     "round06_december_recheck": "withdrawn_keep_original_ranking_speed_and_earned_overdrive"
   },
   "GreatDruk": {

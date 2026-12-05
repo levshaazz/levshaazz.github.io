@@ -227,6 +227,11 @@
           "overdrive": null
         },
         {
+          "future_ranking": {
+            "S_unrounded": 7460.944442454989,
+            "award_S": 2504.5,
+            "measured_at": "2026-12-05T13:16:37+00:00"
+          },
           "student": "GreatDruk",
           "mark": 5,
           "points": 4,
@@ -311,6 +316,11 @@
           "overdrive": null
         },
         {
+          "future_ranking": {
+            "S_unrounded": 7195.387017172878,
+            "award_S": 2507,
+            "measured_at": "2026-12-05T11:07:26+00:00"
+          },
           "student": "revlze",
           "mark": 5,
           "points": 4,

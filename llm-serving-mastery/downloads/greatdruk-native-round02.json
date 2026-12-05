@@ -1,0 +1,115 @@
+{
+  "student": "GreatDruk",
+  "round": 2,
+  "previous_award": {
+    "S": 2504.5,
+    "mark": 5,
+    "points": 4,
+    "rank": null,
+    "overdrive": null,
+    "cleared": false
+  },
+  "measurements": [
+    {
+      "measured_at": "2026-12-05T13:16:37+00:00",
+      "S": 7460.944442454989,
+      "host_S": 2508.1119592235113,
+      "speed_bar_S": 2505.2,
+      "strict_accepted": true,
+      "owner_admitted": false,
+      "min_tokens_required": 243,
+      "lengths": {
+        "judge": {
+          "levels": {
+            "32": {
+              "count": 8,
+              "minimum": 239,
+              "short": 2
+            },
+            "64": {
+              "count": 8,
+              "minimum": 239,
+              "short": 1
+            }
+          },
+          "short": 3,
+          "minimum": 239,
+          "gates_pass": false,
+          "measured_award": {
+            "S": 0.0,
+            "mark": 0.0,
+            "points": 0.0,
+            "rank": null,
+            "overdrive": null,
+            "cleared": false
+          }
+        },
+        "serving": {
+          "levels": {
+            "32": {
+              "count": 8,
+              "minimum": 252,
+              "short": 0
+            },
+            "64": {
+              "count": 8,
+              "minimum": 250,
+              "short": 0
+            }
+          },
+          "short": 0,
+          "minimum": 250,
+          "gates_pass": true,
+          "measured_award": {
+            "S": 7460.9,
+            "mark": 5.0,
+            "points": 4.0,
+            "rank": null,
+            "overdrive": null,
+            "cleared": true
+          }
+        }
+      },
+      "selected_tokenizer": "serving",
+      "similarity_mean": 1.0,
+      "similarity_min": 1.0,
+      "unique_output_share": 1.0,
+      "empty_under_load": 0,
+      "quality": {
+        "gsm8k": 0.955,
+        "ifeval": 0.925,
+        "mmlu_pro": 0.9929
+      },
+      "speed": {
+        "32": {
+          "output_tok_s": 5532.83,
+          "ttft_p95_s": 0.3864
+        },
+        "64": {
+          "output_tok_s": 10060.98,
+          "ttft_p95_s": 0.454
+        }
+      },
+      "adjudicated_measurement": {
+        "S": 7460.9,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": null,
+        "overdrive": null,
+        "cleared": true
+      },
+      "future_ranking_eligible": true,
+      "future_ranking_S_unrounded": 7460.944442454989,
+      "submission": "corrected_submission"
+    }
+  ],
+  "winning_whole_result": "previous",
+  "awarded": {
+    "S": 2504.5,
+    "mark": 5,
+    "points": 4,
+    "rank": null,
+    "overdrive": null,
+    "cleared": false
+  }
+}
