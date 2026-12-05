@@ -330,6 +330,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://levshaazz.github.io/llm-serving-mastery/en/labs/"/>
   </url>
   <url>
+    <loc>https://levshaazz.github.io/llm-serving-mastery/en/leaderboard/archive/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://levshaazz.github.io/llm-serving-mastery/en/leaderboard/archive/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://levshaazz.github.io/llm-serving-mastery/ru/leaderboard/archive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://levshaazz.github.io/llm-serving-mastery/en/leaderboard/archive/"/>
+  </url>
+  <url>
     <loc>https://levshaazz.github.io/llm-serving-mastery/en/leaderboard/</loc>
     <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://levshaazz.github.io/llm-serving-mastery/en/leaderboard/"/>
@@ -825,6 +832,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://levshaazz.github.io/llm-serving-mastery/en/labs/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://levshaazz.github.io/llm-serving-mastery/ru/labs/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://levshaazz.github.io/llm-serving-mastery/en/labs/"/>
+  </url>
+  <url>
+    <loc>https://levshaazz.github.io/llm-serving-mastery/ru/leaderboard/archive/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://levshaazz.github.io/llm-serving-mastery/en/leaderboard/archive/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://levshaazz.github.io/llm-serving-mastery/ru/leaderboard/archive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://levshaazz.github.io/llm-serving-mastery/en/leaderboard/archive/"/>
   </url>
   <url>
     <loc>https://levshaazz.github.io/llm-serving-mastery/ru/leaderboard/</loc>
