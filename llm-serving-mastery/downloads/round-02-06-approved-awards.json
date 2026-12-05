@@ -1,0 +1,38 @@
+{
+  "schema": "round-score-appeals-v1",
+  "intake_date_msk": "2026-12-05",
+  "rows": [
+    {
+      "round": 3,
+      "measured_at": "2026-12-05T01:52:48+00:00",
+      "measured": {
+        "student": "z0sh22",
+        "passed": true,
+        "needs_rerun": false,
+        "reasons": [],
+        "S": 2658.9,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": null,
+        "overdrive": null,
+        "cleared": true
+      }
+    },
+    {
+      "round": 4,
+      "measured_at": "2026-12-05T02:04:26+00:00",
+      "measured": {
+        "student": "z0sh22",
+        "passed": true,
+        "needs_rerun": false,
+        "reasons": [],
+        "S": 2658.9,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": null,
+        "overdrive": null,
+        "cleared": true
+      }
+    }
+  ]
+}

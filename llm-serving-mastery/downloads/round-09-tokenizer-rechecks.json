@@ -1,0 +1,282 @@
+{
+  "schema": "round09-approved-output-counts-v1",
+  "round": 9,
+  "reviewed_at": "2026-12-05T10:01:05.800Z",
+  "original_results_sha256": "56b7c081ef026c5fc035477b265b6c41181e3e45b90c7c11c138ce9a5579faa9",
+  "original_details_sha256": "fbd43e148ffcb79f0e4b8288d377529382571333a82e9e2679acf741cf396a6d",
+  "checks": [
+    {
+      "student": "GreatDruk",
+      "submission": "original_snapshot",
+      "measured_at": "2026-12-05T09:53:50Z",
+      "host_admitted": true,
+      "counter": "model_visible",
+      "quality_source": "original_same_submission",
+      "prior_award": {
+        "goodput": 23.6667,
+        "mark": 0.0,
+        "points": 0.0
+      },
+      "candidate": {
+        "row": {
+          "student": "GreatDruk",
+          "status": "measured",
+          "goodput": 27.4833,
+          "S": 27.4833,
+          "passed": true,
+          "cleared": true,
+          "mark": 5.0,
+          "points": 4.0,
+          "rank": null,
+          "overdrive": null,
+          "reason_codes": []
+        },
+        "details": {
+          "student": "GreatDruk",
+          "quality": {
+            "gsm8k": 0.925,
+            "ifeval": 0.96,
+            "mmlu_pro": 1
+          },
+          "mixed": {
+            "short": {
+              "attempted": 1251,
+              "errors": 0,
+              "slo": 1240,
+              "visible": 1240
+            },
+            "long": {
+              "attempted": 416,
+              "errors": 0,
+              "slo": 410,
+              "visible": 410
+            },
+            "window_good": 1649,
+            "window_completions": 1667
+          },
+          "reason_codes": []
+        }
+      },
+      "selected_award": {
+        "goodput": 27.4833,
+        "mark": 5.0,
+        "points": 4.0
+      },
+      "selected_candidate": true,
+      "paired_common": {
+        "short": {
+          "attempted": 1251,
+          "errors": 0,
+          "slo": 1114,
+          "visible": 1114
+        },
+        "long": {
+          "attempted": 416,
+          "errors": 0,
+          "slo": 363,
+          "visible": 363
+        },
+        "window_good": 1478,
+        "window_completions": 1667
+      },
+      "reported_usage_diagnostic_only": {
+        "short": {
+          "attempted": 1251,
+          "errors": 0,
+          "slo": 1251,
+          "visible": 1251
+        },
+        "long": {
+          "attempted": 416,
+          "errors": 0,
+          "slo": 416,
+          "visible": 416
+        },
+        "window_good": 1667,
+        "window_completions": 1667
+      }
+    },
+    {
+      "student": "Impuls3gg",
+      "submission": "original_snapshot",
+      "measured_at": "2026-12-05T09:58:39Z",
+      "host_admitted": true,
+      "counter": "model_visible",
+      "quality_source": "original_same_submission",
+      "prior_award": {
+        "goodput": 8.2833,
+        "mark": 3.45,
+        "points": 2.76
+      },
+      "candidate": {
+        "row": {
+          "student": "Impuls3gg",
+          "status": "measured",
+          "goodput": 8.2667,
+          "S": 8.2667,
+          "passed": true,
+          "cleared": false,
+          "mark": 3.44,
+          "points": 2.75,
+          "rank": null,
+          "overdrive": null,
+          "reason_codes": []
+        },
+        "details": {
+          "student": "Impuls3gg",
+          "quality": {
+            "gsm8k": 0.81,
+            "ifeval": 0.86,
+            "mmlu_pro": 0.5143
+          },
+          "mixed": {
+            "short": {
+              "attempted": 383,
+              "errors": 0,
+              "slo": 377,
+              "visible": 383
+            },
+            "long": {
+              "attempted": 128,
+              "errors": 0,
+              "slo": 121,
+              "visible": 128
+            },
+            "window_good": 496,
+            "window_completions": 511
+          },
+          "reason_codes": []
+        }
+      },
+      "selected_award": {
+        "goodput": 8.2833,
+        "mark": 3.45,
+        "points": 2.76
+      },
+      "selected_candidate": false,
+      "paired_common": {
+        "short": {
+          "attempted": 383,
+          "errors": 0,
+          "slo": 377,
+          "visible": 383
+        },
+        "long": {
+          "attempted": 128,
+          "errors": 0,
+          "slo": 121,
+          "visible": 128
+        },
+        "window_good": 496,
+        "window_completions": 511
+      },
+      "reported_usage_diagnostic_only": {
+        "short": {
+          "attempted": 383,
+          "errors": 0,
+          "slo": 377,
+          "visible": 383
+        },
+        "long": {
+          "attempted": 128,
+          "errors": 0,
+          "slo": 121,
+          "visible": 128
+        },
+        "window_good": 496,
+        "window_completions": 511
+      }
+    },
+    {
+      "student": "revlze",
+      "submission": "original_snapshot",
+      "measured_at": "2026-12-05T03:38:05Z",
+      "host_admitted": true,
+      "counter": "model_visible",
+      "quality_source": "original_same_submission",
+      "prior_award": {
+        "goodput": 19.1833,
+        "mark": 0.0,
+        "points": 0.0
+      },
+      "candidate": {
+        "row": {
+          "student": "revlze",
+          "status": "measured",
+          "goodput": 31.9833,
+          "S": 31.9833,
+          "passed": true,
+          "cleared": true,
+          "mark": 5.0,
+          "points": 4.0,
+          "rank": null,
+          "overdrive": null,
+          "reason_codes": []
+        },
+        "details": {
+          "student": "revlze",
+          "quality": {
+            "gsm8k": 1,
+            "ifeval": 0.915,
+            "mmlu_pro": 1
+          },
+          "mixed": {
+            "short": {
+              "attempted": 1445,
+              "errors": 0,
+              "slo": 1439,
+              "visible": 1439
+            },
+            "long": {
+              "attempted": 482,
+              "errors": 0,
+              "slo": 481,
+              "visible": 481
+            },
+            "window_good": 1919,
+            "window_completions": 1927
+          },
+          "reason_codes": []
+        }
+      },
+      "selected_award": {
+        "goodput": 31.9833,
+        "mark": 5.0,
+        "points": 4.0
+      },
+      "selected_candidate": true,
+      "paired_common": {
+        "short": {
+          "attempted": 1445,
+          "errors": 0,
+          "slo": 921,
+          "visible": 921
+        },
+        "long": {
+          "attempted": 482,
+          "errors": 0,
+          "slo": 291,
+          "visible": 291
+        },
+        "window_good": 1201,
+        "window_completions": 1927
+      },
+      "reported_usage_diagnostic_only": {
+        "short": {
+          "attempted": 1445,
+          "errors": 0,
+          "slo": 1445,
+          "visible": 1445
+        },
+        "long": {
+          "attempted": 482,
+          "errors": 0,
+          "slo": 482,
+          "visible": 482
+        },
+        "window_good": 1927,
+        "window_completions": 1927
+      }
+    }
+  ]
+}

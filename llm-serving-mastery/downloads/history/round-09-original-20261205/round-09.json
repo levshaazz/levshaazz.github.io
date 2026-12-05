@@ -1,0 +1,378 @@
+{
+  "reviewed_at": "2026-12-05T02:50:07.377Z",
+  "round": 9,
+  "rows": [
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": null,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "startup"
+      ],
+      "status": "student_failure",
+      "student": "Ar2rito"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": null,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "contract"
+      ],
+      "status": "student_failure",
+      "student": "Arinapakalova"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": null,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "no_tag"
+      ],
+      "status": "no_submission",
+      "student": "Corbonat"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": 9.6,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "quality_gsm8k"
+      ],
+      "status": "measured",
+      "student": "dh-lakpazhap"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": 9.6,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "quality_gsm8k"
+      ],
+      "status": "measured",
+      "student": "ext11n7"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": 9.6,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "quality_gsm8k"
+      ],
+      "status": "measured",
+      "student": "Frill13"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": 23.6667,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "mixed_visible"
+      ],
+      "status": "measured",
+      "student": "GreatDruk"
+    },
+    {
+      "S": 8.2833,
+      "cleared": false,
+      "goodput": 8.2833,
+      "mark": 3.45,
+      "overdrive": null,
+      "passed": true,
+      "points": 2.76,
+      "rank": null,
+      "reason_codes": [],
+      "status": "measured",
+      "student": "Impuls3gg"
+    },
+    {
+      "S": 14.65,
+      "cleared": true,
+      "goodput": 14.65,
+      "mark": 5,
+      "overdrive": null,
+      "passed": true,
+      "points": 4,
+      "rank": null,
+      "reason_codes": [],
+      "status": "measured",
+      "student": "klesov-labs"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "access"
+      ],
+      "status": "pending_access",
+      "student": "KsAKarpeeva73"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": null,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "startup"
+      ],
+      "status": "student_failure",
+      "student": "leva-b"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": 14.5333,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "quality_gsm8k"
+      ],
+      "status": "measured",
+      "student": "LLM-erving-mastery"
+    },
+    {
+      "S": 12.8,
+      "cleared": true,
+      "goodput": 12.8,
+      "mark": 5,
+      "overdrive": null,
+      "passed": true,
+      "points": 4,
+      "rank": null,
+      "reason_codes": [],
+      "status": "measured",
+      "student": "milterr-llm-serving"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": null,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "startup"
+      ],
+      "status": "student_failure",
+      "student": "mishin-mikhail"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": null,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "startup"
+      ],
+      "status": "student_failure",
+      "student": "osmanof"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": 9.6,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "quality_gsm8k"
+      ],
+      "status": "measured",
+      "student": "pixel4lex"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": null,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "startup"
+      ],
+      "status": "student_failure",
+      "student": "Relator-001"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": 10.0333,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "quality_gsm8k"
+      ],
+      "status": "measured",
+      "student": "RenRGaming"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": 19.1833,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "mixed_visible",
+        "mixed_slo"
+      ],
+      "status": "measured",
+      "student": "revlze"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": 9.6,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "quality_gsm8k"
+      ],
+      "status": "measured",
+      "student": "SannyKary"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": 14.5333,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "quality_gsm8k"
+      ],
+      "status": "measured",
+      "student": "savov-labs"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": 9.6,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "quality_gsm8k"
+      ],
+      "status": "measured",
+      "student": "shishechka-6"
+    },
+    {
+      "S": 23.4833,
+      "cleared": true,
+      "goodput": 23.4833,
+      "mark": 5,
+      "overdrive": null,
+      "passed": true,
+      "points": 4,
+      "rank": null,
+      "reason_codes": [],
+      "status": "measured",
+      "student": "somepatt-study"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": null,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "prepare"
+      ],
+      "status": "student_failure",
+      "student": "z0sh22"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": null,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "startup"
+      ],
+      "status": "student_failure",
+      "student": "zv3zdochka"
+    }
+  ],
+  "schema": "round09-results-v6",
+  "snapshot_at": "2026-12-04T23:06:14.170Z",
+  "status": "provisional",
+  "thresholds_sha256": "25c2465a3970b6034a1acf302a05307d498a7a1a0fd35073d714682d08c49db9"
+}

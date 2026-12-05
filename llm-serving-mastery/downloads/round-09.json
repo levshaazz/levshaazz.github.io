@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-05T02:50:07.377Z",
+  "reviewed_at": "2026-12-05T10:01:05.800Z",
   "round": 9,
   "rows": [
     {
@@ -93,19 +93,17 @@
       "student": "Frill13"
     },
     {
-      "S": 0,
-      "cleared": false,
-      "goodput": 23.6667,
-      "mark": 0,
-      "overdrive": null,
-      "passed": false,
-      "points": 0,
-      "rank": null,
-      "reason_codes": [
-        "mixed_visible"
-      ],
+      "student": "GreatDruk",
       "status": "measured",
-      "student": "GreatDruk"
+      "goodput": 27.4833,
+      "S": 27.4833,
+      "passed": true,
+      "cleared": true,
+      "mark": 5,
+      "points": 4,
+      "rank": null,
+      "overdrive": null,
+      "reason_codes": []
     },
     {
       "S": 8.2833,
@@ -267,20 +265,17 @@
       "student": "RenRGaming"
     },
     {
-      "S": 0,
-      "cleared": false,
-      "goodput": 19.1833,
-      "mark": 0,
-      "overdrive": null,
-      "passed": false,
-      "points": 0,
-      "rank": null,
-      "reason_codes": [
-        "mixed_visible",
-        "mixed_slo"
-      ],
+      "student": "revlze",
       "status": "measured",
-      "student": "revlze"
+      "goodput": 31.9833,
+      "S": 31.9833,
+      "passed": true,
+      "cleared": true,
+      "mark": 5,
+      "points": 4,
+      "rank": null,
+      "overdrive": null,
+      "reason_codes": []
     },
     {
       "S": 0,

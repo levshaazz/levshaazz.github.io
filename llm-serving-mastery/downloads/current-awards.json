@@ -1,0 +1,1742 @@
+{
+  "schema": "current-course-awards-v1",
+  "rounds": [
+    {
+      "round": 1,
+      "rows": [
+        {
+          "student": "Ar2rito",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "Arinapakalova",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "Corbonat",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "dh-lakpazhap",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "ext11n7",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "Frill13",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "GreatDruk",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "Impuls3gg",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "klesov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "KsAKarpeeva73",
+          "mark": null,
+          "points": null,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "leva-b",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "LLM-erving-mastery",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "milterr-llm-serving",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "mishin-mikhail",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "osmanof",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "pixel4lex",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "Relator-001",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "RenRGaming",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "revlze",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "SannyKary",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "savov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "shishechka-6",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "somepatt-study",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "z0sh22",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "zv3zdochka",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "rows": [
+        {
+          "student": "Ar2rito",
+          "mark": 4.96,
+          "points": 3.97,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Arinapakalova",
+          "mark": 4.98,
+          "points": 3.98,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Corbonat",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "dh-lakpazhap",
+          "mark": 4.96,
+          "points": 3.97,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "ext11n7",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Frill13",
+          "mark": 4.97,
+          "points": 3.98,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "GreatDruk",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Impuls3gg",
+          "mark": 4.97,
+          "points": 3.98,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "klesov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "KsAKarpeeva73",
+          "mark": null,
+          "points": null,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "leva-b",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "LLM-erving-mastery",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "milterr-llm-serving",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "mishin-mikhail",
+          "mark": 4.97,
+          "points": 3.98,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "osmanof",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "pixel4lex",
+          "mark": 4.97,
+          "points": 3.98,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Relator-001",
+          "mark": 4.97,
+          "points": 3.98,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "RenRGaming",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "revlze",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "SannyKary",
+          "mark": 4.97,
+          "points": 3.98,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "savov-labs",
+          "mark": 4.97,
+          "points": 3.98,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "shishechka-6",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "somepatt-study",
+          "mark": 4.95,
+          "points": 3.96,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "z0sh22",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "zv3zdochka",
+          "mark": 4.97,
+          "points": 3.98,
+          "rank": null,
+          "overdrive": null
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "rows": [
+        {
+          "student": "Ar2rito",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Arinapakalova",
+          "mark": 4.85,
+          "points": 3.88,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Corbonat",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "dh-lakpazhap",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "ext11n7",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Frill13",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "GreatDruk",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Impuls3gg",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "klesov-labs",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "KsAKarpeeva73",
+          "mark": null,
+          "points": null,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "leva-b",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "LLM-erving-mastery",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "milterr-llm-serving",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "mishin-mikhail",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "osmanof",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "pixel4lex",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Relator-001",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "RenRGaming",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "revlze",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "SannyKary",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "savov-labs",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "shishechka-6",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "somepatt-study",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "z0sh22",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "zv3zdochka",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "rows": [
+        {
+          "student": "Ar2rito",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Arinapakalova",
+          "mark": 4.77,
+          "points": 3.82,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Corbonat",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "dh-lakpazhap",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "ext11n7",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Frill13",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "GreatDruk",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Impuls3gg",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "klesov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "KsAKarpeeva73",
+          "mark": null,
+          "points": null,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "leva-b",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "LLM-erving-mastery",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "milterr-llm-serving",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "mishin-mikhail",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "osmanof",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "pixel4lex",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Relator-001",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "RenRGaming",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "revlze",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "SannyKary",
+          "mark": 4.77,
+          "points": 3.82,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "savov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "shishechka-6",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "somepatt-study",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "z0sh22",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "zv3zdochka",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "rows": [
+        {
+          "student": "Ar2rito",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Arinapakalova",
+          "mark": 4.7,
+          "points": 3.76,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Corbonat",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "dh-lakpazhap",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "ext11n7",
+          "mark": 4.91,
+          "points": 3.93,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Frill13",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "GreatDruk",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Impuls3gg",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "klesov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "KsAKarpeeva73",
+          "mark": null,
+          "points": null,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "leva-b",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "LLM-erving-mastery",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "milterr-llm-serving",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "mishin-mikhail",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "osmanof",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "pixel4lex",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Relator-001",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "RenRGaming",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "revlze",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "SannyKary",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "savov-labs",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "shishechka-6",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "somepatt-study",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "z0sh22",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "zv3zdochka",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "rows": [
+        {
+          "student": "somepatt-study",
+          "mark": 5,
+          "points": 4,
+          "rank": 1,
+          "overdrive": 2
+        },
+        {
+          "student": "milterr-llm-serving",
+          "mark": 5,
+          "points": 4,
+          "rank": 2,
+          "overdrive": 2
+        },
+        {
+          "student": "revlze",
+          "mark": 5,
+          "points": 4,
+          "rank": 3,
+          "overdrive": 1
+        },
+        {
+          "student": "Impuls3gg",
+          "mark": 5,
+          "points": 4,
+          "rank": 4,
+          "overdrive": 1
+        },
+        {
+          "student": "osmanof",
+          "mark": 5,
+          "points": 4,
+          "rank": 5,
+          "overdrive": 0
+        },
+        {
+          "student": "dh-lakpazhap",
+          "mark": 5,
+          "points": 4,
+          "rank": 6,
+          "overdrive": 0
+        },
+        {
+          "student": "Relator-001",
+          "mark": 5,
+          "points": 4,
+          "rank": 7,
+          "overdrive": 0
+        },
+        {
+          "student": "ext11n7",
+          "mark": 5,
+          "points": 4,
+          "rank": 8,
+          "overdrive": 0
+        },
+        {
+          "student": "GreatDruk",
+          "mark": 5,
+          "points": 4,
+          "rank": 9,
+          "overdrive": 0
+        },
+        {
+          "student": "leva-b",
+          "mark": 5,
+          "points": 4,
+          "rank": 10,
+          "overdrive": 0
+        },
+        {
+          "student": "LLM-erving-mastery",
+          "mark": 5,
+          "points": 4,
+          "rank": 11,
+          "overdrive": 0
+        },
+        {
+          "student": "savov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": 11,
+          "overdrive": 0
+        },
+        {
+          "student": "pixel4lex",
+          "mark": 5,
+          "points": 4,
+          "rank": 13,
+          "overdrive": 0
+        },
+        {
+          "student": "SannyKary",
+          "mark": 5,
+          "points": 4,
+          "rank": 14,
+          "overdrive": 0
+        },
+        {
+          "student": "klesov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": 15,
+          "overdrive": 0
+        },
+        {
+          "student": "shishechka-6",
+          "mark": 5,
+          "points": 4,
+          "rank": 16,
+          "overdrive": 0
+        },
+        {
+          "student": "z0sh22",
+          "mark": 5,
+          "points": 4,
+          "rank": 17,
+          "overdrive": 0
+        },
+        {
+          "student": "zv3zdochka",
+          "mark": 5,
+          "points": 4,
+          "rank": 18,
+          "overdrive": 0
+        },
+        {
+          "student": "Ar2rito",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 19,
+          "overdrive": 0
+        },
+        {
+          "student": "Arinapakalova",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "Corbonat",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "Frill13",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "RenRGaming",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "mishin-mikhail",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "rows": [
+        {
+          "student": "Ar2rito",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "Arinapakalova",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "dh-lakpazhap",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "ext11n7",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "Frill13",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "GreatDruk",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "Impuls3gg",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "klesov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "leva-b",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "LLM-erving-mastery",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "milterr-llm-serving",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "mishin-mikhail",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "osmanof",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "pixel4lex",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "Relator-001",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "RenRGaming",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "revlze",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "SannyKary",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "savov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "shishechka-6",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "somepatt-study",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "z0sh22",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "zv3zdochka",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "rows": [
+        {
+          "student": "Ar2rito",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "Arinapakalova",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "dh-lakpazhap",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "ext11n7",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "Frill13",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "GreatDruk",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "Impuls3gg",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "klesov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "leva-b",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "LLM-erving-mastery",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "milterr-llm-serving",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "mishin-mikhail",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "osmanof",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "pixel4lex",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "Relator-001",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "RenRGaming",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "revlze",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "SannyKary",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "savov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "shishechka-6",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "somepatt-study",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "z0sh22",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        },
+        {
+          "student": "zv3zdochka",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": 0
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "rows": [
+        {
+          "student": "Ar2rito",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Arinapakalova",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Corbonat",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "dh-lakpazhap",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "ext11n7",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Frill13",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "GreatDruk",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Impuls3gg",
+          "mark": 3.45,
+          "points": 2.76,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "klesov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "KsAKarpeeva73",
+          "mark": null,
+          "points": null,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "leva-b",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "LLM-erving-mastery",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "milterr-llm-serving",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "mishin-mikhail",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "osmanof",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "pixel4lex",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "Relator-001",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "RenRGaming",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "revlze",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "SannyKary",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "savov-labs",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "shishechka-6",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "somepatt-study",
+          "mark": 5,
+          "points": 4,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "z0sh22",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        },
+        {
+          "student": "zv3zdochka",
+          "mark": 0,
+          "points": 0,
+          "rank": null,
+          "overdrive": null
+        }
+      ]
+    }
+  ],
+  "totals": [
+    {
+      "student": "Ar2rito",
+      "points": 31.96,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "Arinapakalova",
+      "points": 27.44,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "Corbonat",
+      "points": 0,
+      "graded_rounds": 7,
+      "overdrive": 0
+    },
+    {
+      "student": "dh-lakpazhap",
+      "points": 31.95,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "ext11n7",
+      "points": 31.93,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "Frill13",
+      "points": 27.97,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "GreatDruk",
+      "points": 36,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "Impuls3gg",
+      "points": 34.73,
+      "graded_rounds": 9,
+      "overdrive": 1
+    },
+    {
+      "student": "klesov-labs",
+      "points": 35.99,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "KsAKarpeeva73",
+      "points": null,
+      "graded_rounds": null,
+      "overdrive": null
+    },
+    {
+      "student": "leva-b",
+      "points": 31.99,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "LLM-erving-mastery",
+      "points": 24,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "milterr-llm-serving",
+      "points": 24,
+      "graded_rounds": 9,
+      "overdrive": 2
+    },
+    {
+      "student": "mishin-mikhail",
+      "points": 31.97,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "osmanof",
+      "points": 32,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "pixel4lex",
+      "points": 31.97,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "Relator-001",
+      "points": 31.96,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "RenRGaming",
+      "points": 23.99,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "revlze",
+      "points": 35.98,
+      "graded_rounds": 9,
+      "overdrive": 1
+    },
+    {
+      "student": "SannyKary",
+      "points": 31.79,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "savov-labs",
+      "points": 31.96,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "shishechka-6",
+      "points": 31.99,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "somepatt-study",
+      "points": 35.96,
+      "graded_rounds": 9,
+      "overdrive": 2
+    },
+    {
+      "student": "z0sh22",
+      "points": 31.99,
+      "graded_rounds": 9,
+      "overdrive": 0
+    },
+    {
+      "student": "zv3zdochka",
+      "points": 31.97,
+      "graded_rounds": 9,
+      "overdrive": 0
+    }
+  ]
+}

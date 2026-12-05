@@ -1,0 +1,45 @@
+{
+  "schema": "visible-output-tokenizer-decision-v1",
+  "decision_date_msk": "2026-12-05",
+  "round09": {
+    "scope": "all_registered_submissions",
+    "additional_counter": "submitted_model_tokenizer_on_visible_text",
+    "input_tokenizer": "published_common_tokenizer",
+    "mixed_latency_limits": "published",
+    "quality_floors": "published"
+  },
+  "appeals": {
+    "rounds": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "additional_counter": "submitted_model_tokenizer_on_visible_canary_text",
+    "other_gates": "published"
+  },
+  "selection": "best_whole_award_by_course_points_then_mark",
+  "equal_award": "retain_earlier_selected_result",
+  "server_reported_completion_tokens": "diagnostic_only",
+  "round10": "published_common_tokenizer",
+  "new_places_or_overdrive": false,
+  "original_round09_downloads": {
+    "round-09.json": "downloads/history/round-09-original-20261205/round-09.json",
+    "round-09-measurement-details.json": "downloads/history/round-09-original-20261205/round-09-measurement-details.json"
+  },
+  "final_ranking_late_submission": {
+    "student": "revlze",
+    "submission": "later_5_december_resubmission",
+    "rounds": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "speed": "official_S_from_admitted_all_gates_passing_run_in_that_round",
+    "applies_at": "final_cohort_ranking",
+    "keep_existing_awards": true,
+    "assign_places_or_overdrive_now": false
+  }
+}
