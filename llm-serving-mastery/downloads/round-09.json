@@ -1,0 +1,385 @@
+{
+  "reviewed_at": "2026-12-04T23:51:45.551Z",
+  "round": 9,
+  "rows": [
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "Ar2rito"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "Arinapakalova"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": null,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "no_tag"
+      ],
+      "status": "no_submission",
+      "student": "Corbonat"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "dh-lakpazhap"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "ext11n7"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "Frill13"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": 23.6667,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "mixed_visible"
+      ],
+      "status": "measured",
+      "student": "GreatDruk"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "Impuls3gg"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "klesov-labs"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "access"
+      ],
+      "status": "pending_access",
+      "student": "KsAKarpeeva73"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": null,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "startup"
+      ],
+      "status": "student_failure",
+      "student": "leva-b"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "LLM-erving-mastery"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "milterr-llm-serving"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "mishin-mikhail"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "osmanof"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "pixel4lex"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "Relator-001"
+    },
+    {
+      "S": 0,
+      "cleared": false,
+      "goodput": 10.0333,
+      "mark": 0,
+      "overdrive": null,
+      "passed": false,
+      "points": 0,
+      "rank": null,
+      "reason_codes": [
+        "quality_gsm8k"
+      ],
+      "status": "measured",
+      "student": "RenRGaming"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "revlze"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "SannyKary"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "savov-labs"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "shishechka-6"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "somepatt-study"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "z0sh22"
+    },
+    {
+      "S": null,
+      "cleared": null,
+      "goodput": null,
+      "mark": null,
+      "overdrive": null,
+      "passed": null,
+      "points": null,
+      "rank": null,
+      "reason_codes": [
+        "pending"
+      ],
+      "status": "pending_measurement",
+      "student": "zv3zdochka"
+    }
+  ],
+  "schema": "round09-results-v6",
+  "snapshot_at": "2026-12-04T23:06:14.170Z",
+  "status": "provisional",
+  "thresholds_sha256": "25c2465a3970b6034a1acf302a05307d498a7a1a0fd35073d714682d08c49db9"
+}

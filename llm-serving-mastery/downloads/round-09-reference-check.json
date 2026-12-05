@@ -1,0 +1,30 @@
+{
+  "schema": "round09-reference-check-v1",
+  "date_msk": "2026-12-05",
+  "round": 9,
+  "strict_reference_passed": false,
+  "host_admitted_by_instructor": true,
+  "student_thresholds_changed": false,
+  "window_s": 60,
+  "window_good": 832,
+  "goodput": 13.8667,
+  "quality": {
+    "gsm8k": 0.56,
+    "ifeval": 0.61,
+    "mmlu_pro": 0.3714
+  },
+  "buckets": {
+    "512": {
+      "attempted": 624,
+      "visible": 624,
+      "slo": 624,
+      "errors": 0
+    },
+    "1536": {
+      "attempted": 208,
+      "visible": 208,
+      "slo": 208,
+      "errors": 0
+    }
+  }
+}
