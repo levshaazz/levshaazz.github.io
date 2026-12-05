@@ -2,15 +2,15 @@
   "schema": "round09-measurement-details-v6",
   "round": 9,
   "snapshot_at": "2026-12-04T23:06:14.170Z",
-  "reviewed_at": "2026-12-05T01:24:14.306Z",
-  "results_sha256": "398c01986fb6ecff5da0aa7ade26d90a1a663634e8892ef414b8d5cf350f171c",
+  "reviewed_at": "2026-12-05T01:40:48.832Z",
+  "results_sha256": "7ad83332f74841d6b487aa0ca2ff256b40f41d1ed03fe27f3f3d4cb04661545a",
   "rows": [
     {
       "student": "Ar2rito",
       "quality": null,
       "mixed": null,
       "reason_codes": [
-        "pending"
+        "startup"
       ]
     },
     {
@@ -167,7 +167,7 @@
       "quality": null,
       "mixed": null,
       "reason_codes": [
-        "pending"
+        "startup"
       ]
     },
     {
@@ -180,10 +180,29 @@
     },
     {
       "student": "pixel4lex",
-      "quality": null,
-      "mixed": null,
+      "quality": {
+        "gsm8k": 0.55,
+        "ifeval": 0.595,
+        "mmlu_pro": 0.4143
+      },
+      "mixed": {
+        "short": {
+          "attempted": 436,
+          "visible": 436,
+          "slo": 436,
+          "errors": 0
+        },
+        "long": {
+          "attempted": 145,
+          "visible": 145,
+          "slo": 145,
+          "errors": 0
+        },
+        "window_good": 576,
+        "window_completions": 581
+      },
       "reason_codes": [
-        "pending"
+        "quality_gsm8k"
       ]
     },
     {
@@ -251,10 +270,29 @@
     },
     {
       "student": "SannyKary",
-      "quality": null,
-      "mixed": null,
+      "quality": {
+        "gsm8k": 0.555,
+        "ifeval": 0.595,
+        "mmlu_pro": 0.4
+      },
+      "mixed": {
+        "short": {
+          "attempted": 434,
+          "visible": 434,
+          "slo": 434,
+          "errors": 0
+        },
+        "long": {
+          "attempted": 144,
+          "visible": 144,
+          "slo": 144,
+          "errors": 0
+        },
+        "window_good": 576,
+        "window_completions": 578
+      },
       "reason_codes": [
-        "pending"
+        "quality_gsm8k"
       ]
     },
     {

@@ -1,20 +1,20 @@
 {
-  "reviewed_at": "2026-12-05T01:24:14.306Z",
+  "reviewed_at": "2026-12-05T01:40:48.832Z",
   "round": 9,
   "rows": [
     {
-      "S": null,
-      "cleared": null,
+      "S": 0,
+      "cleared": false,
       "goodput": null,
-      "mark": null,
+      "mark": 0,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": false,
+      "points": 0,
       "rank": null,
       "reason_codes": [
-        "pending"
+        "startup"
       ],
-      "status": "pending_measurement",
+      "status": "student_failure",
       "student": "Ar2rito"
     },
     {
@@ -194,18 +194,18 @@
       "student": "milterr-llm-serving"
     },
     {
-      "S": null,
-      "cleared": null,
+      "S": 0,
+      "cleared": false,
       "goodput": null,
-      "mark": null,
+      "mark": 0,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": false,
+      "points": 0,
       "rank": null,
       "reason_codes": [
-        "pending"
+        "startup"
       ],
-      "status": "pending_measurement",
+      "status": "student_failure",
       "student": "mishin-mikhail"
     },
     {
@@ -224,18 +224,18 @@
       "student": "osmanof"
     },
     {
-      "S": null,
-      "cleared": null,
-      "goodput": null,
-      "mark": null,
+      "S": 0,
+      "cleared": false,
+      "goodput": 9.6,
+      "mark": 0,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": false,
+      "points": 0,
       "rank": null,
       "reason_codes": [
-        "pending"
+        "quality_gsm8k"
       ],
-      "status": "pending_measurement",
+      "status": "measured",
       "student": "pixel4lex"
     },
     {
@@ -285,18 +285,18 @@
       "student": "revlze"
     },
     {
-      "S": null,
-      "cleared": null,
-      "goodput": null,
-      "mark": null,
+      "S": 0,
+      "cleared": false,
+      "goodput": 9.6,
+      "mark": 0,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": false,
+      "points": 0,
       "rank": null,
       "reason_codes": [
-        "pending"
+        "quality_gsm8k"
       ],
-      "status": "pending_measurement",
+      "status": "measured",
       "student": "SannyKary"
     },
     {
