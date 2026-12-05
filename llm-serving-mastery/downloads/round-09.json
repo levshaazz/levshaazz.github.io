@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-05T00:19:03.002Z",
+  "reviewed_at": "2026-12-05T00:56:02.525Z",
   "round": 9,
   "rows": [
     {
@@ -108,18 +108,16 @@
       "student": "GreatDruk"
     },
     {
-      "S": null,
-      "cleared": null,
-      "goodput": null,
-      "mark": null,
+      "S": 8.2833,
+      "cleared": false,
+      "goodput": 8.2833,
+      "mark": 3.45,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": true,
+      "points": 2.76,
       "rank": null,
-      "reason_codes": [
-        "pending"
-      ],
-      "status": "pending_measurement",
+      "reason_codes": [],
+      "status": "measured",
       "student": "Impuls3gg"
     },
     {
@@ -273,18 +271,19 @@
       "student": "RenRGaming"
     },
     {
-      "S": null,
-      "cleared": null,
-      "goodput": null,
-      "mark": null,
+      "S": 0,
+      "cleared": false,
+      "goodput": 19.1833,
+      "mark": 0,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": false,
+      "points": 0,
       "rank": null,
       "reason_codes": [
-        "pending"
+        "mixed_visible",
+        "mixed_slo"
       ],
-      "status": "pending_measurement",
+      "status": "measured",
       "student": "revlze"
     },
     {
@@ -333,18 +332,16 @@
       "student": "shishechka-6"
     },
     {
-      "S": null,
-      "cleared": null,
-      "goodput": null,
-      "mark": null,
+      "S": 23.4833,
+      "cleared": true,
+      "goodput": 23.4833,
+      "mark": 5,
       "overdrive": null,
-      "passed": null,
-      "points": null,
+      "passed": true,
+      "points": 4,
       "rank": null,
-      "reason_codes": [
-        "pending"
-      ],
-      "status": "pending_measurement",
+      "reason_codes": [],
+      "status": "measured",
       "student": "somepatt-study"
     },
     {

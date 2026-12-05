@@ -1,0 +1,35 @@
+{
+  "schema": "round-score-appeal-result-v1",
+  "round": 5,
+  "student": "revlze",
+  "measured_at": "2026-12-05T00:23:55+00:00",
+  "passed": true,
+  "cleared": false,
+  "full_credit_S": 2671.8,
+  "measured_S": 2665.699,
+  "quality": {
+    "gsm8k": 0.58,
+    "ifeval": 0.56,
+    "mmlu_pro": 0.4857
+  },
+  "load": {
+    "32": {
+      "output_tok_s": 2214.23,
+      "ttft_p95_s": 0.2794
+    },
+    "64": {
+      "output_tok_s": 3209.22,
+      "ttft_p95_s": 0.3535
+    }
+  },
+  "previous_award": {
+    "mark": 0,
+    "points": 0
+  },
+  "awarded": {
+    "mark": 4.99,
+    "points": 3.99,
+    "rank": null,
+    "overdrive": null
+  }
+}

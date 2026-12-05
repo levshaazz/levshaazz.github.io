@@ -2,8 +2,8 @@
   "schema": "round09-measurement-details-v6",
   "round": 9,
   "snapshot_at": "2026-12-04T23:06:14.170Z",
-  "reviewed_at": "2026-12-05T00:19:03.002Z",
-  "results_sha256": "ac3500c068d6f61fb2cbcad5847ac52d7c653870e98494f199a61842eac78345",
+  "reviewed_at": "2026-12-05T00:56:02.525Z",
+  "results_sha256": "f84b96aca3439a43cf1ab46a78cd8b6b3126b59a09e59f958520c74cf74a6e04",
   "rows": [
     {
       "student": "Ar2rito",
@@ -82,11 +82,28 @@
     },
     {
       "student": "Impuls3gg",
-      "quality": null,
-      "mixed": null,
-      "reason_codes": [
-        "pending"
-      ]
+      "quality": {
+        "gsm8k": 0.81,
+        "ifeval": 0.86,
+        "mmlu_pro": 0.5143
+      },
+      "mixed": {
+        "short": {
+          "attempted": 383,
+          "visible": 383,
+          "slo": 377,
+          "errors": 0
+        },
+        "long": {
+          "attempted": 128,
+          "visible": 128,
+          "slo": 122,
+          "errors": 0
+        },
+        "window_good": 497,
+        "window_completions": 511
+      },
+      "reason_codes": []
     },
     {
       "student": "klesov-labs",
@@ -189,10 +206,30 @@
     },
     {
       "student": "revlze",
-      "quality": null,
-      "mixed": null,
+      "quality": {
+        "gsm8k": 1,
+        "ifeval": 0.915,
+        "mmlu_pro": 1
+      },
+      "mixed": {
+        "short": {
+          "attempted": 1394,
+          "visible": 877,
+          "slo": 877,
+          "errors": 0
+        },
+        "long": {
+          "attempted": 465,
+          "visible": 274,
+          "slo": 274,
+          "errors": 0
+        },
+        "window_good": 1151,
+        "window_completions": 1859
+      },
       "reason_codes": [
-        "pending"
+        "mixed_visible",
+        "mixed_slo"
       ]
     },
     {
@@ -221,11 +258,28 @@
     },
     {
       "student": "somepatt-study",
-      "quality": null,
-      "mixed": null,
-      "reason_codes": [
-        "pending"
-      ]
+      "quality": {
+        "gsm8k": 0.83,
+        "ifeval": 0.875,
+        "mmlu_pro": 0.9786
+      },
+      "mixed": {
+        "short": {
+          "attempted": 1089,
+          "visible": 1052,
+          "slo": 1052,
+          "errors": 0
+        },
+        "long": {
+          "attempted": 362,
+          "visible": 354,
+          "slo": 354,
+          "errors": 0
+        },
+        "window_good": 1409,
+        "window_completions": 1451
+      },
+      "reason_codes": []
     },
     {
       "student": "z0sh22",
