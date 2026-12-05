@@ -1,0 +1,66 @@
+{
+  "schema": "comparable-recheck-decisions-v1",
+  "decision_date_msk": "2026-12-05",
+  "host": {
+    "rounds": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "scope": "december_original_and_paired_appeal_controls",
+    "maximum_relative_speed_shortfall": 0.005,
+    "speed_scale": 1,
+    "other_control_gates": "published_for_each_round",
+    "student_gates": "published_for_each_round",
+    "keep_original_strict_result": true,
+    "earlier_explicit_admissions": "preserved_for_original_scope",
+    "prior_round05_control": {
+      "host_S": 2657.0702224066267,
+      "target_S": 2671.8,
+      "covered_appeals": [
+        "revlze",
+        "z0sh22"
+      ]
+    }
+  },
+  "round06": {
+    "rerank": "previously_ranked_field_with_GreatDruk_corrected_submission",
+    "earned_overdrive_floor": "per_student",
+    "base_awards": "retain_best_whole_award",
+    "november_awards_only_appeal": "remains_unranked"
+  },
+  "revlze": {
+    "round02_later_submission_eligible_S": 7195.387017172878,
+    "round03_both_december_submissions": "withdrawn_keep_3.99_course_points",
+    "round04_later_submission": "withdrawn_keep_4_course_points",
+    "round05_later_submission": "failed_length_gate",
+    "round06_december_recheck": "withdrawn_keep_original_ranking_speed_and_earned_overdrive"
+  },
+  "GreatDruk": {
+    "additional_final_ranking_rounds": [2, 4],
+    "condition": "admitted_control_and_all_student_gates",
+    "speed_for_future_ranking": "unrounded_official_S",
+    "base_award": "preserve_better_whole_result"
+  },
+  "access_makeup": {
+    "rounds": [
+      2,
+      3,
+      4,
+      5,
+      9
+    ],
+    "personal_notice_date_msk": "2026-12-05",
+    "working_dates_msk": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
+    ],
+    "last_minute_msk": "2026-12-09T23:59:00+03:00",
+    "close_from_msk": "2026-12-10T00:00:00+03:00",
+    "missing_access": "ungraded_no_penalty",
+    "verified_historical_submission": "eligible_for_separate_later_review"
+  }
+}

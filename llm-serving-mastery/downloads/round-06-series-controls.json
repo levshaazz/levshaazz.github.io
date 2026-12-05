@@ -1,0 +1,48 @@
+{
+  "schema": "round06-december-host-series-v1",
+  "round": 6,
+  "decision_at": "2026-12-05T12:36:00Z",
+  "machine_speed_tolerance_fraction": 0.005,
+  "student_speed_bar": 2671.8,
+  "controls": [
+    {
+      "student": "GreatDruk",
+      "comparison": "earlier_common",
+      "host_S": 2667.135785969661,
+      "required_S": 2671.8,
+      "strict_accepted": false,
+      "admitted_by_series": true,
+      "student_S_unrounded": 7768.479225466205,
+      "common_short_outputs": 2,
+      "common_gates_pass": false,
+      "declared_gates_pass": null,
+      "withdrawn_from_ranking": false
+    },
+    {
+      "student": "revlze",
+      "comparison": "earlier_common",
+      "host_S": 2664.695534052624,
+      "required_S": 2671.8,
+      "strict_accepted": false,
+      "admitted_by_series": true,
+      "student_S_unrounded": 7842.124964523328,
+      "common_short_outputs": 5,
+      "common_gates_pass": false,
+      "declared_gates_pass": null,
+      "withdrawn_from_ranking": true
+    },
+    {
+      "student": "GreatDruk",
+      "comparison": "paired_model",
+      "host_S": 2666.7105114728897,
+      "required_S": 2671.8,
+      "strict_accepted": false,
+      "admitted_by_series": true,
+      "student_S_unrounded": 7521.489457806879,
+      "common_short_outputs": 2,
+      "common_gates_pass": false,
+      "declared_gates_pass": true,
+      "withdrawn_from_ranking": false
+    }
+  ]
+}

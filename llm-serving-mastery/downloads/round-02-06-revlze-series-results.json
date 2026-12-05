@@ -1,0 +1,866 @@
+{
+  "schema": "december-revlze-adjudicated-rechecks-v1",
+  "decision_date_msk": "2026-12-05",
+  "student": "revlze",
+  "paired_cases": [
+    {
+      "student": "revlze",
+      "round": 2,
+      "previous_award": {
+        "S": 2507,
+        "mark": 5,
+        "points": 4,
+        "rank": null,
+        "overdrive": null,
+        "cleared": true
+      },
+      "measurements": [
+        {
+          "measured_at": "2026-12-05T11:07:26+00:00",
+          "S": 7195.387017172878,
+          "host_S": 2507.959850057413,
+          "speed_bar_S": 2505.2,
+          "strict_accepted": true,
+          "owner_admitted": false,
+          "min_tokens_required": 243,
+          "lengths": {
+            "judge": {
+              "levels": {
+                "32": {
+                  "count": 8,
+                  "minimum": 254,
+                  "short": 0
+                },
+                "64": {
+                  "count": 8,
+                  "minimum": 251,
+                  "short": 0
+                }
+              },
+              "short": 0,
+              "minimum": 251,
+              "gates_pass": true,
+              "measured_award": {
+                "S": 7195.4,
+                "mark": 5.0,
+                "points": 4.0,
+                "rank": null,
+                "overdrive": null,
+                "cleared": true
+              }
+            },
+            "serving": {
+              "levels": {
+                "32": {
+                  "count": 8,
+                  "minimum": 254,
+                  "short": 0
+                },
+                "64": {
+                  "count": 8,
+                  "minimum": 251,
+                  "short": 0
+                }
+              },
+              "short": 0,
+              "minimum": 251,
+              "gates_pass": true,
+              "measured_award": {
+                "S": 7195.4,
+                "mark": 5.0,
+                "points": 4.0,
+                "rank": null,
+                "overdrive": null,
+                "cleared": true
+              }
+            }
+          },
+          "selected_tokenizer": "judge",
+          "similarity_mean": 0.839,
+          "similarity_min": 0.238,
+          "unique_output_share": 1.0,
+          "empty_under_load": 0,
+          "quality": {
+            "gsm8k": 0.785,
+            "ifeval": 0.705,
+            "mmlu_pro": 0.9643
+          },
+          "speed": {
+            "32": {
+              "output_tok_s": 5503.21,
+              "ttft_p95_s": 0.2265
+            },
+            "64": {
+              "output_tok_s": 9407.89,
+              "ttft_p95_s": 0.2982
+            }
+          },
+          "adjudicated_measurement": {
+            "S": 7195.4,
+            "mark": 5.0,
+            "points": 4.0,
+            "rank": null,
+            "overdrive": null,
+            "cleared": true
+          },
+          "future_ranking_eligible": true,
+          "future_ranking_S_unrounded": 7195.387017172878,
+          "withdrawn_from_ranking_by_student": false,
+          "submission": "later_5_december",
+          "host_qualified": true,
+          "host_speed_tolerance_fraction": 0.005
+        }
+      ],
+      "winning_whole_result": "previous",
+      "awarded": {
+        "S": 2507,
+        "mark": 5,
+        "points": 4,
+        "rank": null,
+        "overdrive": null,
+        "cleared": true
+      }
+    },
+    {
+      "student": "revlze",
+      "round": 3,
+      "previous_award": {
+        "S": 2560,
+        "mark": 4.99,
+        "points": 3.99,
+        "rank": null,
+        "overdrive": null,
+        "cleared": false
+      },
+      "measurements": [
+        {
+          "measured_at": "2026-12-05T10:14:19+00:00",
+          "S": 7712.307637095399,
+          "host_S": 2562.472147731561,
+          "speed_bar_S": 2562.8,
+          "strict_accepted": false,
+          "owner_admitted": true,
+          "min_tokens_required": 243,
+          "lengths": {
+            "judge": {
+              "levels": {
+                "32": {
+                  "count": 8,
+                  "minimum": 227,
+                  "short": 3
+                },
+                "64": {
+                  "count": 8,
+                  "minimum": 217,
+                  "short": 3
+                }
+              },
+              "short": 6,
+              "minimum": 217,
+              "gates_pass": false,
+              "measured_award": {
+                "S": 0.0,
+                "mark": 0.0,
+                "points": 0.0,
+                "rank": null,
+                "overdrive": null,
+                "cleared": false
+              }
+            },
+            "serving": {
+              "levels": {
+                "32": {
+                  "count": 8,
+                  "minimum": 255,
+                  "short": 0
+                },
+                "64": {
+                  "count": 8,
+                  "minimum": 253,
+                  "short": 0
+                }
+              },
+              "short": 0,
+              "minimum": 253,
+              "gates_pass": true,
+              "measured_award": {
+                "S": 7712.3,
+                "mark": 5.0,
+                "points": 4.0,
+                "rank": null,
+                "overdrive": null,
+                "cleared": true
+              }
+            }
+          },
+          "selected_tokenizer": "serving",
+          "similarity_mean": 0.887,
+          "similarity_min": 0.035,
+          "unique_output_share": 1.0,
+          "empty_under_load": 0,
+          "quality": {
+            "gsm8k": 1.0,
+            "ifeval": 0.885,
+            "mmlu_pro": 1.0
+          },
+          "speed": {
+            "32": {
+              "output_tok_s": 6256.66,
+              "ttft_p95_s": 0.1438
+            },
+            "64": {
+              "output_tok_s": 9506.62,
+              "ttft_p95_s": 0.179
+            }
+          },
+          "adjudicated_measurement": {
+            "S": 7712.3,
+            "mark": 5.0,
+            "points": 4.0,
+            "rank": null,
+            "overdrive": null,
+            "cleared": true
+          },
+          "future_ranking_eligible": false,
+          "future_ranking_S_unrounded": null,
+          "withdrawn_from_ranking_by_student": true,
+          "submission": "earlier_5_december",
+          "host_qualified": true,
+          "host_speed_tolerance_fraction": 0.005
+        },
+        {
+          "measured_at": "2026-12-05T10:34:20+00:00",
+          "S": 7242.993601474462,
+          "host_S": 2562.472147731561,
+          "speed_bar_S": 2562.8,
+          "strict_accepted": false,
+          "owner_admitted": true,
+          "min_tokens_required": 243,
+          "lengths": {
+            "judge": {
+              "levels": {
+                "32": {
+                  "count": 8,
+                  "minimum": 254,
+                  "short": 0
+                },
+                "64": {
+                  "count": 8,
+                  "minimum": 251,
+                  "short": 0
+                }
+              },
+              "short": 0,
+              "minimum": 251,
+              "gates_pass": true,
+              "measured_award": {
+                "S": 7243.0,
+                "mark": 5.0,
+                "points": 4.0,
+                "rank": null,
+                "overdrive": null,
+                "cleared": true
+              }
+            },
+            "serving": {
+              "levels": {
+                "32": {
+                  "count": 8,
+                  "minimum": 254,
+                  "short": 0
+                },
+                "64": {
+                  "count": 8,
+                  "minimum": 251,
+                  "short": 0
+                }
+              },
+              "short": 0,
+              "minimum": 251,
+              "gates_pass": true,
+              "measured_award": {
+                "S": 7243.0,
+                "mark": 5.0,
+                "points": 4.0,
+                "rank": null,
+                "overdrive": null,
+                "cleared": true
+              }
+            }
+          },
+          "selected_tokenizer": "judge",
+          "similarity_mean": 0.878,
+          "similarity_min": 0.118,
+          "unique_output_share": 1.0,
+          "empty_under_load": 0,
+          "quality": {
+            "gsm8k": 0.805,
+            "ifeval": 0.755,
+            "mmlu_pro": 0.9643
+          },
+          "speed": {
+            "32": {
+              "output_tok_s": 5575.65,
+              "ttft_p95_s": 0.2239
+            },
+            "64": {
+              "output_tok_s": 9408.94,
+              "ttft_p95_s": 0.1549
+            }
+          },
+          "adjudicated_measurement": {
+            "S": 7243.0,
+            "mark": 5.0,
+            "points": 4.0,
+            "rank": null,
+            "overdrive": null,
+            "cleared": true
+          },
+          "future_ranking_eligible": false,
+          "future_ranking_S_unrounded": null,
+          "withdrawn_from_ranking_by_student": true,
+          "submission": "later_5_december",
+          "host_qualified": true,
+          "host_speed_tolerance_fraction": 0.005
+        }
+      ],
+      "winning_whole_result": "previous",
+      "awarded": {
+        "S": 2560,
+        "mark": 4.99,
+        "points": 3.99,
+        "rank": null,
+        "overdrive": null,
+        "cleared": false
+      }
+    },
+    {
+      "student": "revlze",
+      "round": 4,
+      "previous_award": {
+        "S": 2624.8,
+        "mark": 5,
+        "points": 4,
+        "rank": null,
+        "overdrive": null,
+        "cleared": true
+      },
+      "measurements": [
+        {
+          "measured_at": "2026-12-05T11:19:44+00:00",
+          "S": 7258.469799530752,
+          "host_S": 2616.796576732704,
+          "speed_bar_S": 2623.6,
+          "strict_accepted": false,
+          "owner_admitted": true,
+          "min_tokens_required": 243,
+          "lengths": {
+            "judge": {
+              "levels": {
+                "32": {
+                  "count": 8,
+                  "minimum": 254,
+                  "short": 0
+                },
+                "64": {
+                  "count": 8,
+                  "minimum": 256,
+                  "short": 0
+                }
+              },
+              "short": 0,
+              "minimum": 254,
+              "gates_pass": true,
+              "measured_award": {
+                "S": 7258.5,
+                "mark": 5.0,
+                "points": 4.0,
+                "rank": null,
+                "overdrive": null,
+                "cleared": true
+              }
+            },
+            "serving": {
+              "levels": {
+                "32": {
+                  "count": 8,
+                  "minimum": 254,
+                  "short": 0
+                },
+                "64": {
+                  "count": 8,
+                  "minimum": 256,
+                  "short": 0
+                }
+              },
+              "short": 0,
+              "minimum": 254,
+              "gates_pass": true,
+              "measured_award": {
+                "S": 7258.5,
+                "mark": 5.0,
+                "points": 4.0,
+                "rank": null,
+                "overdrive": null,
+                "cleared": true
+              }
+            }
+          },
+          "selected_tokenizer": "judge",
+          "similarity_mean": 0.917,
+          "similarity_min": 0.218,
+          "unique_output_share": 1.0,
+          "empty_under_load": 0,
+          "quality": {
+            "gsm8k": 0.825,
+            "ifeval": 0.74,
+            "mmlu_pro": 0.9857
+          },
+          "speed": {
+            "32": {
+              "output_tok_s": 5580.73,
+              "ttft_p95_s": 0.2193
+            },
+            "64": {
+              "output_tok_s": 9440.59,
+              "ttft_p95_s": 0.292
+            }
+          },
+          "adjudicated_measurement": {
+            "S": 7258.5,
+            "mark": 5.0,
+            "points": 4.0,
+            "rank": null,
+            "overdrive": null,
+            "cleared": true
+          },
+          "future_ranking_eligible": false,
+          "future_ranking_S_unrounded": null,
+          "withdrawn_from_ranking_by_student": true,
+          "submission": "later_5_december",
+          "host_qualified": true,
+          "host_speed_tolerance_fraction": 0.005
+        }
+      ],
+      "winning_whole_result": "previous",
+      "awarded": {
+        "S": 2624.8,
+        "mark": 5,
+        "points": 4,
+        "rank": null,
+        "overdrive": null,
+        "cleared": true
+      }
+    },
+    {
+      "student": "revlze",
+      "round": 5,
+      "previous_award": {
+        "S": 2665.7,
+        "mark": 4.99,
+        "points": 3.99,
+        "rank": null,
+        "overdrive": null,
+        "cleared": false
+      },
+      "measurements": [
+        {
+          "measured_at": "2026-12-05T10:46:31+00:00",
+          "S": 7884.598332597546,
+          "host_S": 2670.15574897795,
+          "speed_bar_S": 2671.8,
+          "strict_accepted": false,
+          "owner_admitted": true,
+          "min_tokens_required": 243,
+          "lengths": {
+            "judge": {
+              "levels": {
+                "32": {
+                  "count": 8,
+                  "minimum": 227,
+                  "short": 4
+                },
+                "64": {
+                  "count": 8,
+                  "minimum": 230,
+                  "short": 5
+                }
+              },
+              "short": 9,
+              "minimum": 227,
+              "gates_pass": false,
+              "measured_award": {
+                "S": 0.0,
+                "mark": 0.0,
+                "points": 0.0,
+                "rank": null,
+                "overdrive": null,
+                "cleared": false
+              }
+            },
+            "serving": {
+              "levels": {
+                "32": {
+                  "count": 8,
+                  "minimum": 250,
+                  "short": 0
+                },
+                "64": {
+                  "count": 8,
+                  "minimum": 253,
+                  "short": 0
+                }
+              },
+              "short": 0,
+              "minimum": 250,
+              "gates_pass": false,
+              "measured_award": {
+                "S": 0.0,
+                "mark": 0.0,
+                "points": 0.0,
+                "rank": null,
+                "overdrive": null,
+                "cleared": false
+              }
+            }
+          },
+          "selected_tokenizer": "judge",
+          "similarity_mean": 0.755,
+          "similarity_min": 0.252,
+          "unique_output_share": 1.0,
+          "empty_under_load": 0,
+          "quality": {
+            "gsm8k": 0.995,
+            "ifeval": 0.855,
+            "mmlu_pro": 1.0
+          },
+          "speed": {
+            "32": {
+              "output_tok_s": 6215.62,
+              "ttft_p95_s": 0.1413
+            },
+            "64": {
+              "output_tok_s": 10001.72,
+              "ttft_p95_s": 0.1632
+            }
+          },
+          "adjudicated_measurement": {
+            "S": 0.0,
+            "mark": 0.0,
+            "points": 0.0,
+            "rank": null,
+            "overdrive": null,
+            "cleared": false
+          },
+          "future_ranking_eligible": false,
+          "future_ranking_S_unrounded": null,
+          "withdrawn_from_ranking_by_student": false,
+          "submission": "earlier_5_december",
+          "host_qualified": true,
+          "host_speed_tolerance_fraction": 0.005
+        },
+        {
+          "measured_at": "2026-12-05T10:53:11+00:00",
+          "S": 7194.312135013326,
+          "host_S": 2670.15574897795,
+          "speed_bar_S": 2671.8,
+          "strict_accepted": false,
+          "owner_admitted": true,
+          "min_tokens_required": 243,
+          "lengths": {
+            "judge": {
+              "levels": {
+                "32": {
+                  "count": 8,
+                  "minimum": 219,
+                  "short": 1
+                },
+                "64": {
+                  "count": 8,
+                  "minimum": 253,
+                  "short": 0
+                }
+              },
+              "short": 1,
+              "minimum": 219,
+              "gates_pass": false,
+              "measured_award": {
+                "S": 0.0,
+                "mark": 0.0,
+                "points": 0.0,
+                "rank": null,
+                "overdrive": null,
+                "cleared": false
+              }
+            },
+            "serving": {
+              "levels": {
+                "32": {
+                  "count": 8,
+                  "minimum": 219,
+                  "short": 1
+                },
+                "64": {
+                  "count": 8,
+                  "minimum": 253,
+                  "short": 0
+                }
+              },
+              "short": 1,
+              "minimum": 219,
+              "gates_pass": false,
+              "measured_award": {
+                "S": 0.0,
+                "mark": 0.0,
+                "points": 0.0,
+                "rank": null,
+                "overdrive": null,
+                "cleared": false
+              }
+            }
+          },
+          "selected_tokenizer": "judge",
+          "similarity_mean": 0.909,
+          "similarity_min": 0.035,
+          "unique_output_share": 1.0,
+          "empty_under_load": 0,
+          "quality": {
+            "gsm8k": 0.84,
+            "ifeval": 0.715,
+            "mmlu_pro": 0.95
+          },
+          "speed": {
+            "32": {
+              "output_tok_s": 5495.1,
+              "ttft_p95_s": 0.2299
+            },
+            "64": {
+              "output_tok_s": 9418.96,
+              "ttft_p95_s": 0.3141
+            }
+          },
+          "adjudicated_measurement": {
+            "S": 0.0,
+            "mark": 0.0,
+            "points": 0.0,
+            "rank": null,
+            "overdrive": null,
+            "cleared": false
+          },
+          "future_ranking_eligible": false,
+          "future_ranking_S_unrounded": null,
+          "withdrawn_from_ranking_by_student": false,
+          "submission": "later_5_december",
+          "host_qualified": true,
+          "host_speed_tolerance_fraction": 0.005
+        }
+      ],
+      "winning_whole_result": "previous",
+      "awarded": {
+        "S": 2665.7,
+        "mark": 4.99,
+        "points": 3.99,
+        "rank": null,
+        "overdrive": null,
+        "cleared": false
+      }
+    }
+  ],
+  "earlier_common_tokenizer": [
+    {
+      "round": 2,
+      "measured_at": "2026-12-05T03:31:53+00:00",
+      "S": 7723.390613130997,
+      "strict_accepted": true,
+      "owner_admitted": false,
+      "host_qualified": true,
+      "host_S": 2513.2890067797616,
+      "speed_bar_S": 2505.2,
+      "host_speed_tolerance_fraction": 0.005,
+      "adjudicated_measurement": {
+        "S": 0.0,
+        "mark": 0.0,
+        "points": 0.0,
+        "rank": null,
+        "overdrive": null,
+        "cleared": false
+      },
+      "withdrawn_from_ranking_by_student": false,
+      "future_ranking_eligible": false,
+      "future_ranking_S_unrounded": null,
+      "previous_award": {
+        "S": 2507,
+        "mark": 5,
+        "points": 4,
+        "rank": null,
+        "overdrive": null,
+        "cleared": true
+      },
+      "winning_whole_result": "previous",
+      "awarded": {
+        "S": 2507,
+        "mark": 5,
+        "points": 4,
+        "rank": null,
+        "overdrive": null,
+        "cleared": true
+      }
+    },
+    {
+      "round": 3,
+      "measured_at": "2026-12-05T03:54:29+00:00",
+      "S": 7757.490627748125,
+      "strict_accepted": false,
+      "owner_admitted": true,
+      "host_qualified": true,
+      "host_S": 2556.869857755768,
+      "speed_bar_S": 2562.8,
+      "host_speed_tolerance_fraction": 0.005,
+      "adjudicated_measurement": {
+        "S": 0.0,
+        "mark": 0.0,
+        "points": 0.0,
+        "rank": null,
+        "overdrive": null,
+        "cleared": false
+      },
+      "withdrawn_from_ranking_by_student": true,
+      "future_ranking_eligible": false,
+      "future_ranking_S_unrounded": null,
+      "previous_award": {
+        "S": 2560,
+        "mark": 4.99,
+        "points": 3.99,
+        "rank": null,
+        "overdrive": null,
+        "cleared": false
+      },
+      "winning_whole_result": "previous",
+      "awarded": {
+        "S": 2560,
+        "mark": 4.99,
+        "points": 3.99,
+        "rank": null,
+        "overdrive": null,
+        "cleared": false
+      }
+    },
+    {
+      "round": 4,
+      "measured_at": "2026-12-05T04:07:04+00:00",
+      "S": 7708.004499933819,
+      "strict_accepted": false,
+      "owner_admitted": true,
+      "host_qualified": true,
+      "host_S": 2621.933604193668,
+      "speed_bar_S": 2623.6,
+      "host_speed_tolerance_fraction": 0.005,
+      "adjudicated_measurement": {
+        "S": 0.0,
+        "mark": 0.0,
+        "points": 0.0,
+        "rank": null,
+        "overdrive": null,
+        "cleared": false
+      },
+      "withdrawn_from_ranking_by_student": false,
+      "future_ranking_eligible": false,
+      "future_ranking_S_unrounded": null,
+      "previous_award": {
+        "S": 2624.8,
+        "mark": 5,
+        "points": 4,
+        "rank": null,
+        "overdrive": null,
+        "cleared": true
+      },
+      "winning_whole_result": "previous",
+      "awarded": {
+        "S": 2624.8,
+        "mark": 5,
+        "points": 4,
+        "rank": null,
+        "overdrive": null,
+        "cleared": true
+      }
+    },
+    {
+      "round": 5,
+      "measured_at": "2026-12-05T04:19:06+00:00",
+      "S": 7890.141010412932,
+      "strict_accepted": false,
+      "owner_admitted": true,
+      "host_qualified": true,
+      "host_S": 2665.621359158123,
+      "speed_bar_S": 2671.8,
+      "host_speed_tolerance_fraction": 0.005,
+      "adjudicated_measurement": {
+        "S": 0.0,
+        "mark": 0.0,
+        "points": 0.0,
+        "rank": null,
+        "overdrive": null,
+        "cleared": false
+      },
+      "withdrawn_from_ranking_by_student": false,
+      "future_ranking_eligible": false,
+      "future_ranking_S_unrounded": null,
+      "previous_award": {
+        "S": 2665.7,
+        "mark": 4.99,
+        "points": 3.99,
+        "rank": null,
+        "overdrive": null,
+        "cleared": false
+      },
+      "winning_whole_result": "previous",
+      "awarded": {
+        "S": 2665.7,
+        "mark": 4.99,
+        "points": 3.99,
+        "rank": null,
+        "overdrive": null,
+        "cleared": false
+      }
+    },
+    {
+      "round": 6,
+      "measured_at": "2026-12-05T04:31:09+00:00",
+      "S": 7842.124964523328,
+      "strict_accepted": false,
+      "owner_admitted": true,
+      "host_qualified": true,
+      "host_S": 2664.695534052624,
+      "speed_bar_S": 2671.8,
+      "host_speed_tolerance_fraction": 0.005,
+      "adjudicated_measurement": {
+        "S": 0.0,
+        "mark": 0.0,
+        "points": 0.0,
+        "rank": null,
+        "overdrive": null,
+        "cleared": false
+      },
+      "withdrawn_from_ranking_by_student": true,
+      "future_ranking_eligible": false,
+      "future_ranking_S_unrounded": null,
+      "previous_award": {
+        "S": 2679.2,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 3,
+        "overdrive": 1,
+        "cleared": true
+      },
+      "winning_whole_result": "previous",
+      "awarded": {
+        "S": 2679.2,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 3,
+        "overdrive": 1,
+        "cleared": true
+      }
+    }
+  ]
+}

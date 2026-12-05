@@ -1,0 +1,748 @@
+{
+  "schema": "round06-december-reranking-v1",
+  "round": 6,
+  "decision_at": "2026-12-05T12:36:00Z",
+  "snapshot_at": "2026-11-13T17:36:02.297+00:00",
+  "capture_completed_at": "2026-11-13T17:36:21.216+00:00",
+  "machine_speed_tolerance_fraction": 0.005,
+  "full_credit_S": 2671.8,
+  "field_size": 24,
+  "rows": [
+    {
+      "student": "GreatDruk",
+      "prior": {
+        "student": "GreatDruk",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2676.8,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 9,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 7521.5,
+      "band_overdrive": 2,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "GreatDruk",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 7521.5,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 1,
+        "overdrive": 2,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "somepatt-study",
+      "prior": {
+        "student": "somepatt-study",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 6315.7,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 1,
+        "overdrive": 2,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 6315.7,
+      "band_overdrive": 2,
+      "overdrive_floor": 2,
+      "effective": {
+        "student": "somepatt-study",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 6315.7,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 2,
+        "overdrive": 2,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "milterr-llm-serving",
+      "prior": {
+        "student": "milterr-llm-serving",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2680.0,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 2,
+        "overdrive": 2,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 2680.0,
+      "band_overdrive": 1,
+      "overdrive_floor": 2,
+      "effective": {
+        "student": "milterr-llm-serving",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2680.0,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 3,
+        "overdrive": 2,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "revlze",
+      "prior": {
+        "student": "revlze",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2679.2,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 3,
+        "overdrive": 1,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 2679.2,
+      "band_overdrive": 1,
+      "overdrive_floor": 1,
+      "effective": {
+        "student": "revlze",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2679.2,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 4,
+        "overdrive": 1,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "Impuls3gg",
+      "prior": {
+        "student": "Impuls3gg",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2679.0,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 4,
+        "overdrive": 1,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 2679.0,
+      "band_overdrive": 0,
+      "overdrive_floor": 1,
+      "effective": {
+        "student": "Impuls3gg",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2679.0,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 5,
+        "overdrive": 1,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "osmanof",
+      "prior": {
+        "student": "osmanof",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2678.9,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 5,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 2678.9,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "osmanof",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2678.9,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 6,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "dh-lakpazhap",
+      "prior": {
+        "student": "dh-lakpazhap",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2677.7,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 6,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 2677.7,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "dh-lakpazhap",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2677.7,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 7,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "Relator-001",
+      "prior": {
+        "student": "Relator-001",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2677.2,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 7,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 2677.2,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "Relator-001",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2677.2,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 8,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "ext11n7",
+      "prior": {
+        "student": "ext11n7",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2677.0,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 8,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 2677.0,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "ext11n7",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2677.0,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 9,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "leva-b",
+      "prior": {
+        "student": "leva-b",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2676.2,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 10,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 2676.2,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "leva-b",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2676.2,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 10,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "LLM-erving-mastery",
+      "prior": {
+        "student": "LLM-erving-mastery",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2675.8,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 11,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 2675.8,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "LLM-erving-mastery",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2675.8,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 11,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "savov-labs",
+      "prior": {
+        "student": "savov-labs",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2675.8,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 11,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 2675.8,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "savov-labs",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2675.8,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 11,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "pixel4lex",
+      "prior": {
+        "student": "pixel4lex",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2675.3,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 13,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 2675.3,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "pixel4lex",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2675.3,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 13,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "SannyKary",
+      "prior": {
+        "student": "SannyKary",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2674.4,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 14,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 2674.4,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "SannyKary",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2674.4,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 14,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "klesov-labs",
+      "prior": {
+        "student": "klesov-labs",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2674.2,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 15,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 2674.2,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "klesov-labs",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2674.2,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 15,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "shishechka-6",
+      "prior": {
+        "student": "shishechka-6",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2674.1,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 16,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 2674.1,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "shishechka-6",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2674.1,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 16,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "z0sh22",
+      "prior": {
+        "student": "z0sh22",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2673.5,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 17,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 2673.5,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "z0sh22",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2673.5,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 17,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "zv3zdochka",
+      "prior": {
+        "student": "zv3zdochka",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2673.2,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 18,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      },
+      "ranking_S": 2673.2,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "zv3zdochka",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2673.2,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": 18,
+        "overdrive": 0,
+        "cleared": true,
+        "reasons": []
+      }
+    },
+    {
+      "student": "Ar2rito",
+      "prior": {
+        "student": "Ar2rito",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2668.9,
+        "mark": 4.99,
+        "points": 3.99,
+        "rank": 19,
+        "overdrive": 0,
+        "cleared": false,
+        "reasons": []
+      },
+      "ranking_S": 2668.9,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "Ar2rito",
+        "passed": true,
+        "needs_rerun": false,
+        "S": 2668.9,
+        "mark": 4.99,
+        "points": 3.99,
+        "rank": 19,
+        "overdrive": 0,
+        "cleared": false,
+        "reasons": []
+      }
+    },
+    {
+      "student": "Arinapakalova",
+      "prior": {
+        "student": "Arinapakalova",
+        "passed": false,
+        "needs_rerun": false,
+        "S": 0.0,
+        "mark": 0.0,
+        "points": 0.0,
+        "rank": null,
+        "overdrive": 0,
+        "cleared": false,
+        "reasons": [
+          "Required round tag was absent from the recorded snapshot."
+        ]
+      },
+      "ranking_S": null,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "Arinapakalova",
+        "passed": false,
+        "needs_rerun": false,
+        "S": 0.0,
+        "mark": 0.0,
+        "points": 0.0,
+        "rank": null,
+        "overdrive": 0,
+        "cleared": false,
+        "reasons": [
+          "Required round tag was absent from the recorded snapshot."
+        ]
+      }
+    },
+    {
+      "student": "Corbonat",
+      "prior": {
+        "student": "Corbonat",
+        "passed": false,
+        "needs_rerun": false,
+        "S": 0.0,
+        "mark": 0.0,
+        "points": 0.0,
+        "rank": null,
+        "overdrive": 0,
+        "cleared": false,
+        "reasons": [
+          "Required round tag was absent from the recorded snapshot."
+        ]
+      },
+      "ranking_S": null,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "Corbonat",
+        "passed": false,
+        "needs_rerun": false,
+        "S": 0.0,
+        "mark": 0.0,
+        "points": 0.0,
+        "rank": null,
+        "overdrive": 0,
+        "cleared": false,
+        "reasons": [
+          "Required round tag was absent from the recorded snapshot."
+        ]
+      }
+    },
+    {
+      "student": "Frill13",
+      "prior": {
+        "student": "Frill13",
+        "passed": false,
+        "needs_rerun": false,
+        "S": 0.0,
+        "mark": 0.0,
+        "points": 0.0,
+        "rank": null,
+        "overdrive": 0,
+        "cleared": false,
+        "reasons": [
+          "mmlu_pro 0.379 < gate 0.379"
+        ]
+      },
+      "ranking_S": null,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "Frill13",
+        "passed": false,
+        "needs_rerun": false,
+        "S": 0.0,
+        "mark": 0.0,
+        "points": 0.0,
+        "rank": null,
+        "overdrive": 0,
+        "cleared": false,
+        "reasons": [
+          "mmlu_pro 0.379 < gate 0.379"
+        ]
+      }
+    },
+    {
+      "student": "RenRGaming",
+      "prior": {
+        "student": "RenRGaming",
+        "passed": false,
+        "needs_rerun": false,
+        "S": 0.0,
+        "mark": 0.0,
+        "points": 0.0,
+        "rank": null,
+        "overdrive": 0,
+        "cleared": false,
+        "reasons": [
+          "Server preparation or startup failed; see private feedback."
+        ]
+      },
+      "ranking_S": null,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "RenRGaming",
+        "passed": false,
+        "needs_rerun": false,
+        "S": 0.0,
+        "mark": 0.0,
+        "points": 0.0,
+        "rank": null,
+        "overdrive": 0,
+        "cleared": false,
+        "reasons": [
+          "Server preparation or startup failed; see private feedback."
+        ]
+      }
+    },
+    {
+      "student": "mishin-mikhail",
+      "prior": {
+        "student": "mishin-mikhail",
+        "passed": true,
+        "needs_rerun": false,
+        "reasons": [],
+        "S": 2670.2,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": null,
+        "overdrive": 0,
+        "cleared": false
+      },
+      "ranking_S": null,
+      "band_overdrive": 0,
+      "overdrive_floor": 0,
+      "effective": {
+        "student": "mishin-mikhail",
+        "passed": true,
+        "needs_rerun": false,
+        "reasons": [],
+        "S": 2670.2,
+        "mark": 5.0,
+        "points": 4.0,
+        "rank": null,
+        "overdrive": 0,
+        "cleared": false
+      }
+    }
+  ]
+}

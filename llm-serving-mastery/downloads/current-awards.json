@@ -905,63 +905,63 @@
       "round": 6,
       "rows": [
         {
-          "student": "somepatt-study",
+          "student": "GreatDruk",
           "mark": 5,
           "points": 4,
           "rank": 1,
           "overdrive": 2
         },
         {
-          "student": "milterr-llm-serving",
+          "student": "somepatt-study",
           "mark": 5,
           "points": 4,
           "rank": 2,
           "overdrive": 2
         },
         {
-          "student": "revlze",
+          "student": "milterr-llm-serving",
           "mark": 5,
           "points": 4,
           "rank": 3,
-          "overdrive": 1
+          "overdrive": 2
         },
         {
-          "student": "Impuls3gg",
+          "student": "revlze",
           "mark": 5,
           "points": 4,
           "rank": 4,
           "overdrive": 1
         },
         {
-          "student": "osmanof",
+          "student": "Impuls3gg",
           "mark": 5,
           "points": 4,
           "rank": 5,
-          "overdrive": 0
+          "overdrive": 1
         },
         {
-          "student": "dh-lakpazhap",
+          "student": "osmanof",
           "mark": 5,
           "points": 4,
           "rank": 6,
           "overdrive": 0
         },
         {
-          "student": "Relator-001",
+          "student": "dh-lakpazhap",
           "mark": 5,
           "points": 4,
           "rank": 7,
           "overdrive": 0
         },
         {
-          "student": "ext11n7",
+          "student": "Relator-001",
           "mark": 5,
           "points": 4,
           "rank": 8,
           "overdrive": 0
         },
         {
-          "student": "GreatDruk",
+          "student": "ext11n7",
           "mark": 5,
           "points": 4,
           "rank": 9,
@@ -1628,7 +1628,7 @@
       "student": "GreatDruk",
       "points": 36,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 2
     },
     {
       "student": "Impuls3gg",
