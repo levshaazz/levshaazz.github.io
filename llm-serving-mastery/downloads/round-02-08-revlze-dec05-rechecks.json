@@ -1,0 +1,432 @@
+{
+  "schema": "round02-08-resubmission-checks-v1",
+  "student": "revlze",
+  "date_msk": "2026-12-05",
+  "checks": [
+    {
+      "round": 2,
+      "measured_at": "2026-12-05T03:31:53+00:00",
+      "reference": {
+        "strict_passed": true,
+        "measured_S": 2513.289,
+        "full_credit_S": 2505.2
+      },
+      "assessment": "strict_host_accepted",
+      "measured_S": 7723.3906,
+      "student_gates_passed": false,
+      "failed_checks": [
+        "control_output_length"
+      ],
+      "quality": {
+        "gsm8k": 1,
+        "ifeval": 0.855,
+        "mmlu_pro": 1
+      },
+      "load": {
+        "32": {
+          "output_tok_s": 6120.45,
+          "ttft_p95_s": 0.1603,
+          "requests_ok": 313,
+          "requests_failed": 0
+        },
+        "64": {
+          "output_tok_s": 9746.14,
+          "ttft_p95_s": 0.175,
+          "requests_ok": 366,
+          "requests_failed": 0
+        }
+      },
+      "output_check": {
+        "mean_similarity": 0.844,
+        "minimum_mean_similarity": 0.8,
+        "minimum_tokens": 243,
+        "allowed_short_outputs": 0,
+        "total": 16,
+        "short_outputs": 3,
+        "empty_outputs": 0,
+        "by_concurrency": {
+          "32": {
+            "short_outputs": 2,
+            "observed_minimum_tokens": 234,
+            "responses": 8
+          },
+          "64": {
+            "short_outputs": 1,
+            "observed_minimum_tokens": 101,
+            "responses": 8
+          }
+        }
+      },
+      "previous_award": {
+        "S": 2507,
+        "mark": 5,
+        "points": 4,
+        "rank": null,
+        "overdrive": null
+      },
+      "official_candidate": {
+        "S": 0,
+        "mark": 0,
+        "points": 0,
+        "rank": null,
+        "overdrive": null
+      },
+      "selected_award": {
+        "S": 2507,
+        "mark": 5,
+        "points": 4,
+        "rank": null,
+        "overdrive": null
+      }
+    },
+    {
+      "round": 3,
+      "measured_at": "2026-12-05T03:54:29+00:00",
+      "reference": {
+        "strict_passed": false,
+        "measured_S": 2556.8699,
+        "full_credit_S": 2562.8
+      },
+      "assessment": "technical_only",
+      "measured_S": 7757.4906,
+      "student_gates_passed": false,
+      "failed_checks": [
+        "control_output_length"
+      ],
+      "quality": {
+        "gsm8k": 1,
+        "ifeval": 0.89,
+        "mmlu_pro": 1
+      },
+      "load": {
+        "32": {
+          "output_tok_s": 6157.38,
+          "ttft_p95_s": 0.1542,
+          "requests_ok": 295,
+          "requests_failed": 0
+        },
+        "64": {
+          "output_tok_s": 9773.42,
+          "ttft_p95_s": 0.1988,
+          "requests_ok": 380,
+          "requests_failed": 0
+        }
+      },
+      "output_check": {
+        "mean_similarity": 0.824,
+        "minimum_mean_similarity": 0.8,
+        "minimum_tokens": 243,
+        "allowed_short_outputs": 0,
+        "total": 16,
+        "short_outputs": 6,
+        "empty_outputs": 0,
+        "by_concurrency": {
+          "32": {
+            "short_outputs": 3,
+            "observed_minimum_tokens": 227,
+            "responses": 8
+          },
+          "64": {
+            "short_outputs": 3,
+            "observed_minimum_tokens": 217,
+            "responses": 8
+          }
+        }
+      },
+      "previous_award": {
+        "S": 2560,
+        "mark": 4.99,
+        "points": 3.99,
+        "rank": null,
+        "overdrive": null
+      },
+      "official_candidate": null,
+      "selected_award": {
+        "S": 2560,
+        "mark": 4.99,
+        "points": 3.99,
+        "rank": null,
+        "overdrive": null
+      }
+    },
+    {
+      "round": 4,
+      "measured_at": "2026-12-05T04:07:04+00:00",
+      "reference": {
+        "strict_passed": false,
+        "measured_S": 2621.9336,
+        "full_credit_S": 2623.6
+      },
+      "assessment": "technical_only",
+      "measured_S": 7708.0045,
+      "student_gates_passed": false,
+      "failed_checks": [
+        "control_similarity",
+        "control_output_length"
+      ],
+      "quality": {
+        "gsm8k": 1,
+        "ifeval": 0.865,
+        "mmlu_pro": 1
+      },
+      "load": {
+        "32": {
+          "output_tok_s": 6148.73,
+          "ttft_p95_s": 0.1474,
+          "requests_ok": 310,
+          "requests_failed": 0
+        },
+        "64": {
+          "output_tok_s": 9662.7,
+          "ttft_p95_s": 0.1831,
+          "requests_ok": 370,
+          "requests_failed": 0
+        }
+      },
+      "output_check": {
+        "mean_similarity": 0.77,
+        "minimum_mean_similarity": 0.8,
+        "minimum_tokens": 243,
+        "allowed_short_outputs": 0,
+        "total": 16,
+        "short_outputs": 7,
+        "empty_outputs": 0,
+        "by_concurrency": {
+          "32": {
+            "short_outputs": 4,
+            "observed_minimum_tokens": 216,
+            "responses": 8
+          },
+          "64": {
+            "short_outputs": 3,
+            "observed_minimum_tokens": 202,
+            "responses": 8
+          }
+        }
+      },
+      "previous_award": {
+        "S": 2624.8,
+        "mark": 5,
+        "points": 4,
+        "rank": null,
+        "overdrive": null
+      },
+      "official_candidate": null,
+      "selected_award": {
+        "S": 2624.8,
+        "mark": 5,
+        "points": 4,
+        "rank": null,
+        "overdrive": null
+      }
+    },
+    {
+      "round": 5,
+      "measured_at": "2026-12-05T04:19:06+00:00",
+      "reference": {
+        "strict_passed": false,
+        "measured_S": 2665.6214,
+        "full_credit_S": 2671.8
+      },
+      "assessment": "technical_only",
+      "measured_S": 7890.141,
+      "student_gates_passed": false,
+      "failed_checks": [
+        "control_output_length"
+      ],
+      "quality": {
+        "gsm8k": 0.995,
+        "ifeval": 0.855,
+        "mmlu_pro": 1
+      },
+      "load": {
+        "32": {
+          "output_tok_s": 6338.66,
+          "ttft_p95_s": 0.1286,
+          "requests_ok": 301,
+          "requests_failed": 0
+        },
+        "64": {
+          "output_tok_s": 9821.37,
+          "ttft_p95_s": 0.1586,
+          "requests_ok": 367,
+          "requests_failed": 0
+        }
+      },
+      "output_check": {
+        "mean_similarity": 0.843,
+        "minimum_mean_similarity": 0.8,
+        "minimum_tokens": 243,
+        "allowed_short_outputs": 0,
+        "total": 16,
+        "short_outputs": 9,
+        "empty_outputs": 0,
+        "by_concurrency": {
+          "32": {
+            "short_outputs": 4,
+            "observed_minimum_tokens": 227,
+            "responses": 8
+          },
+          "64": {
+            "short_outputs": 5,
+            "observed_minimum_tokens": 230,
+            "responses": 8
+          }
+        }
+      },
+      "previous_award": {
+        "S": 2665.7,
+        "mark": 4.99,
+        "points": 3.99,
+        "rank": null,
+        "overdrive": null
+      },
+      "official_candidate": null,
+      "selected_award": {
+        "S": 2665.7,
+        "mark": 4.99,
+        "points": 3.99,
+        "rank": null,
+        "overdrive": null
+      }
+    },
+    {
+      "round": 6,
+      "measured_at": "2026-12-05T04:31:09+00:00",
+      "reference": {
+        "strict_passed": false,
+        "measured_S": 2664.6955,
+        "full_credit_S": 2671.8
+      },
+      "assessment": "technical_only",
+      "measured_S": 7842.125,
+      "student_gates_passed": false,
+      "failed_checks": [
+        "control_output_length"
+      ],
+      "quality": {
+        "gsm8k": 1,
+        "ifeval": 0.865,
+        "mmlu_pro": 1
+      },
+      "load": {
+        "32": {
+          "output_tok_s": 6252.89,
+          "ttft_p95_s": 0.1476,
+          "requests_ok": 318,
+          "requests_failed": 0
+        },
+        "64": {
+          "output_tok_s": 9835.28,
+          "ttft_p95_s": 0.1819,
+          "requests_ok": 370,
+          "requests_failed": 0
+        }
+      },
+      "output_check": {
+        "mean_similarity": 0.881,
+        "minimum_mean_similarity": 0.8,
+        "minimum_tokens": 243,
+        "allowed_short_outputs": 0,
+        "total": 16,
+        "short_outputs": 5,
+        "empty_outputs": 0,
+        "by_concurrency": {
+          "32": {
+            "short_outputs": 2,
+            "observed_minimum_tokens": 193,
+            "responses": 8
+          },
+          "64": {
+            "short_outputs": 3,
+            "observed_minimum_tokens": 181,
+            "responses": 8
+          }
+        }
+      },
+      "previous_award": {
+        "S": 2679.2,
+        "mark": 5,
+        "points": 4,
+        "rank": 3,
+        "overdrive": 1
+      },
+      "official_candidate": null,
+      "selected_award": {
+        "S": 2679.2,
+        "mark": 5,
+        "points": 4,
+        "rank": 3,
+        "overdrive": 1
+      }
+    }
+  ],
+  "participation_recheck": {
+    "rounds": [
+      7,
+      8
+    ],
+    "measured_at": "2026-12-05T04:37:50+00:00",
+    "assessment": "technical_only",
+    "runs": 1,
+    "same_submission_and_profile": true,
+    "previous_attempt": "infrastructure_stop",
+    "previous_diagnostic_download": "downloads/round-07-08-revlze-recheck.json",
+    "quality": {
+      "gsm8k": 1,
+      "ifeval": 0.905,
+      "mmlu_pro": 1
+    },
+    "load": {
+      "32": {
+        "output_tok_s": 6175.39,
+        "ttft_p95_s": 0.1419,
+        "requests_ok": 315,
+        "requests_failed": 0
+      },
+      "64": {
+        "output_tok_s": 9794.81,
+        "ttft_p95_s": 0.1524,
+        "requests_ok": 380,
+        "requests_failed": 0
+      }
+    },
+    "output_check": {
+      "minimum_tokens": 243,
+      "control_responses": 16,
+      "short_outputs": 3,
+      "empty_outputs": 0,
+      "observed_minimum_tokens": 205,
+      "mean_similarity": 0.79,
+      "by_concurrency": {
+        "32": {
+          "responses": 8,
+          "short_outputs": 2,
+          "observed_minimum_tokens": 236
+        },
+        "64": {
+          "responses": 8,
+          "short_outputs": 1,
+          "observed_minimum_tokens": 205
+        }
+      }
+    },
+    "participation_awards": [
+      {
+        "round": 7,
+        "mark": 5,
+        "points": 4,
+        "overdrive": 0,
+        "rank": null
+      },
+      {
+        "round": 8,
+        "mark": 5,
+        "points": 4,
+        "overdrive": 0,
+        "rank": null
+      }
+    ],
+    "measured_S": 7777.3242
+  }
+}

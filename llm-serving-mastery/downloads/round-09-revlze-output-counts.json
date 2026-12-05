@@ -1,0 +1,94 @@
+{
+  "schema": "round09-output-count-comparison-v1",
+  "round": 9,
+  "student": "revlze",
+  "date_msk": "2026-12-05",
+  "assessment": "diagnostic_only",
+  "new_award": null,
+  "official_results": "downloads/round-09.json",
+  "official_measurements": "downloads/round-09-measurement-details.json",
+  "original": {
+    "window_good": 1151,
+    "window_completions": 1859,
+    "goodput": 19.1833,
+    "mark": 0,
+    "points": 0
+  },
+  "protocol": {
+    "concurrency": 64,
+    "warmup_s": 10,
+    "window_s": 60,
+    "inputs_tokens": [
+      512,
+      1536
+    ],
+    "minimum_output_tokens": 243,
+    "max_ttft_ms": 800,
+    "max_tpot_ms": 30,
+    "extra_final_usage_frame": true,
+    "quality_repeated": false
+  },
+  "window_completions": 1927,
+  "transport_errors": 0,
+  "finish_reason_length": 1927,
+  "usage_ge_243": 1927,
+  "methods": [
+    {
+      "method": "judge_tokenizer",
+      "window_good": 1201,
+      "goodput": 20.0167,
+      "buckets": {
+        "512": {
+          "attempted": 1445,
+          "visible": 921,
+          "slo": 921,
+          "errors": 0
+        },
+        "1536": {
+          "attempted": 482,
+          "visible": 291,
+          "slo": 291,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "method": "model_tokenizer",
+      "window_good": 1919,
+      "goodput": 31.9833,
+      "buckets": {
+        "512": {
+          "attempted": 1445,
+          "visible": 1439,
+          "slo": 1439,
+          "errors": 0
+        },
+        "1536": {
+          "attempted": 482,
+          "visible": 481,
+          "slo": 481,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "method": "server_completion_tokens",
+      "window_good": 1927,
+      "goodput": 32.1167,
+      "buckets": {
+        "512": {
+          "attempted": 1445,
+          "visible": 1445,
+          "slo": 1445,
+          "errors": 0
+        },
+        "1536": {
+          "attempted": 482,
+          "visible": 482,
+          "slo": 482,
+          "errors": 0
+        }
+      }
+    }
+  ]
+}
