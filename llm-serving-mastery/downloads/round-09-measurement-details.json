@@ -2,8 +2,8 @@
   "schema": "round09-measurement-details-v6",
   "round": 9,
   "snapshot_at": "2026-12-04T23:06:14.170Z",
-  "reviewed_at": "2026-12-05T10:01:05.800Z",
-  "results_sha256": "7e3f2ae12c6e020f1d3306b28ecf56f9834cc6486754ae1dda0260079fb27a15",
+  "reviewed_at": "2026-12-05T10:29:27.566Z",
+  "results_sha256": "508544464d4c9e69a19b3c30cb8609ea7f9b6a3628bfd2b3ef925b2a06015002",
   "rows": [
     {
       "student": "Ar2rito",

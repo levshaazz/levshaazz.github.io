@@ -1,7 +1,7 @@
 {
   "schema": "round09-approved-output-counts-v1",
   "round": 9,
-  "reviewed_at": "2026-12-05T10:01:05.800Z",
+  "reviewed_at": "2026-12-05T10:29:27.566Z",
   "original_results_sha256": "56b7c081ef026c5fc035477b265b6c41181e3e45b90c7c11c138ce9a5579faa9",
   "original_details_sha256": "fbd43e148ffcb79f0e4b8288d377529382571333a82e9e2679acf741cf396a6d",
   "checks": [
@@ -277,6 +277,82 @@
         "window_good": 1927,
         "window_completions": 1927
       }
+    },
+    {
+      "student": "revlze",
+      "submission": "later_5_december",
+      "measured_at": "2026-12-05T10:27:16+00:00",
+      "host_admitted": true,
+      "counter": "model_visible",
+      "quality_source": "new_full",
+      "prior_award": {
+        "goodput": 31.9833,
+        "mark": 5.0,
+        "points": 4.0
+      },
+      "candidate": {
+        "row": {
+          "student": "revlze",
+          "status": "measured",
+          "goodput": 26.7167,
+          "S": 26.7167,
+          "passed": true,
+          "cleared": true,
+          "mark": 5.0,
+          "points": 4.0,
+          "rank": null,
+          "overdrive": null,
+          "reason_codes": []
+        },
+        "details": {
+          "student": "revlze",
+          "quality": {
+            "gsm8k": 0.82,
+            "ifeval": 0.815,
+            "mmlu_pro": 0.9714
+          },
+          "mixed": {
+            "short": {
+              "attempted": 1202,
+              "errors": 0,
+              "slo": 1202,
+              "visible": 1202
+            },
+            "long": {
+              "attempted": 401,
+              "errors": 0,
+              "slo": 401,
+              "visible": 401
+            },
+            "window_good": 1603,
+            "window_completions": 1603
+          },
+          "reason_codes": []
+        }
+      },
+      "selected_award": {
+        "goodput": 31.9833,
+        "mark": 5.0,
+        "points": 4.0
+      },
+      "selected_candidate": false,
+      "paired_common": {
+        "short": {
+          "attempted": 1202,
+          "errors": 0,
+          "slo": 1202,
+          "visible": 1202
+        },
+        "long": {
+          "attempted": 401,
+          "errors": 0,
+          "slo": 401,
+          "visible": 401
+        },
+        "window_good": 1603,
+        "window_completions": 1603
+      },
+      "reported_usage_diagnostic_only": null
     }
   ]
 }
