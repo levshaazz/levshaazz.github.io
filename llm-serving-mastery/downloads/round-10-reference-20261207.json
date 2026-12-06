@@ -1,0 +1,89 @@
+{
+  "schema": "round10-reference-check-v2",
+  "round": 10,
+  "date_msk": "2026-12-07",
+  "accepted": true,
+  "announced_thresholds_sha256": "1867d91e56b2c8658cb440b9a9cb2fc4da125923d27e2221b50f1764727d7662",
+  "reference": {
+    "model": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "runtime": "vLLM 0.29.0 · FP8 (CUTLASS) · BF16 recurrent state",
+    "serve_argv": [
+      "vllm",
+      "serve",
+      "Qwen/Qwen3.5-2B",
+      "--revision",
+      "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "--served-model-name",
+      "submission",
+      "--host",
+      "0.0.0.0",
+      "--port",
+      "8000",
+      "--dtype",
+      "bfloat16",
+      "--max-model-len",
+      "4096",
+      "--gpu-memory-utilization",
+      "0.90",
+      "--max-num-seqs",
+      "64",
+      "--attention-backend",
+      "TRITON_ATTN",
+      "--max-num-batched-tokens",
+      "2048",
+      "--quantization",
+      "fp8",
+      "--language-model-only",
+      "--default-chat-template-kwargs",
+      "{\"enable_thinking\":false}",
+      "--kv-cache-memory-bytes",
+      "6442450944",
+      "--mamba-ssm-cache-dtype",
+      "bfloat16",
+      "--async-scheduling"
+    ],
+    "environment": {
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1",
+      "VLLM_USE_V2_MODEL_RUNNER": "0",
+      "VLLM_USE_FLASHINFER_SAMPLER": "0"
+    }
+  },
+  "quality": {
+    "gsm8k": 0.61,
+    "ifeval": 0.64,
+    "mmlu_pro": 0.4143
+  },
+  "quality_items": {
+    "gsm8k": 200,
+    "ifeval": 200,
+    "mmlu_pro": 140
+  },
+  "quality_correct": {
+    "gsm8k": 122,
+    "ifeval": 128,
+    "mmlu_pro": 58
+  },
+  "concurrency": 64,
+  "window_s": 60,
+  "window_good": 1001,
+  "window_completions": 1024,
+  "window_carry_in": 64,
+  "window_carry_in_good": 64,
+  "goodput": 16.6833,
+  "buckets": {
+    "512": {
+      "attempted": 768,
+      "visible": 768,
+      "slo": 752,
+      "errors": 0
+    },
+    "1536": {
+      "attempted": 256,
+      "visible": 256,
+      "slo": 249,
+      "errors": 0
+    }
+  }
+}
