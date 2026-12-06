@@ -529,11 +529,12 @@
           "overdrive": null
         },
         {
+          "overdrive_floor": 2,
           "student": "somepatt-study",
           "mark": 5,
           "points": 4,
           "rank": null,
-          "overdrive": null
+          "overdrive": 2
         },
         {
           "student": "z0sh22",
@@ -681,6 +682,11 @@
           "overdrive": null
         },
         {
+          "future_ranking": {
+            "S_unrounded": 7258.469799530752,
+            "award_S": 2624.8,
+            "measured_at": "2026-12-05T11:19:44+00:00"
+          },
           "student": "revlze",
           "mark": 5,
           "points": 4,
@@ -709,11 +715,12 @@
           "overdrive": null
         },
         {
+          "overdrive_floor": 2,
           "student": "somepatt-study",
           "mark": 5,
           "points": 4,
           "rank": null,
-          "overdrive": null
+          "overdrive": 2
         },
         {
           "student": "z0sh22",
@@ -889,11 +896,12 @@
           "overdrive": null
         },
         {
+          "overdrive_floor": 2,
           "student": "somepatt-study",
           "mark": 5,
           "points": 4,
           "rank": null,
-          "overdrive": null
+          "overdrive": 2
         },
         {
           "student": "z0sh22",
@@ -1601,152 +1609,202 @@
     {
       "student": "Ar2rito",
       "points": 31.96,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "Arinapakalova",
       "points": 27.44,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "Corbonat",
       "points": 0,
+      "capstone_points": 10,
       "graded_rounds": 7,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "dh-lakpazhap",
       "points": 31.95,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "ext11n7",
       "points": 31.93,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "Frill13",
       "points": 27.97,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "GreatDruk",
       "points": 36,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 2
+      "overdrive": 2,
+      "exam_waiver_earned": false
     },
     {
       "student": "Impuls3gg",
       "points": 34.73,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 1
+      "overdrive": 1,
+      "exam_waiver_earned": false
     },
     {
       "student": "klesov-labs",
       "points": 35.99,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "KsAKarpeeva73",
       "points": null,
+      "capstone_points": 10,
       "graded_rounds": null,
-      "overdrive": null
+      "overdrive": null,
+      "exam_waiver_earned": null
     },
     {
       "student": "leva-b",
       "points": 31.99,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "LLM-erving-mastery",
       "points": 24,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "milterr-llm-serving",
       "points": 24,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 2
+      "overdrive": 2,
+      "exam_waiver_earned": false
     },
     {
       "student": "mishin-mikhail",
       "points": 31.97,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "osmanof",
       "points": 32,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "pixel4lex",
       "points": 31.97,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "Relator-001",
       "points": 31.96,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "RenRGaming",
       "points": 23.99,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "revlze",
       "points": 35.98,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 1
+      "overdrive": 1,
+      "exam_waiver_earned": false
     },
     {
       "student": "SannyKary",
       "points": 31.79,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "savov-labs",
       "points": 31.96,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "shishechka-6",
       "points": 31.99,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "somepatt-study",
       "points": 35.96,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 2
+      "overdrive": 8,
+      "exam_waiver_earned": true
     },
     {
       "student": "z0sh22",
       "points": 31.99,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     },
     {
       "student": "zv3zdochka",
       "points": 31.97,
+      "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0
+      "overdrive": 0,
+      "exam_waiver_earned": false
     }
   ]
 }

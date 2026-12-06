@@ -217,7 +217,7 @@
               <span class="toc-num">05</span>
               <span class="toc-text">
                 <span class="toc-title"><span lang="en">Grading</span><span lang="ru">Оценивание</span></span>
-                <span class="toc-sub"><span lang="en">exam, leaderboard, defense, policy</span><span lang="ru">экзамен, лидерборд, защита, политика</span></span>
+                <span class="toc-sub"><span lang="en">exam, leaderboard, capstone, policy</span><span lang="ru">экзамен, лидерборд, капстоун, правила</span></span>
               </span>
             </a>
             <a class="toc-item" href="#/37">
@@ -748,10 +748,10 @@
               <tr><td>13</td><td><span lang="en">LLMOps: observability, monitoring, cost</span><span lang="ru">LLMOps: наблюдаемость, мониторинг, стоимость</span></td><td><span lang="en">Prometheus + Grafana for vLLM</span><span lang="ru">Prometheus + Grafana для vLLM</span></td></tr>
               <tr><td>14</td><td><span lang="en">Fine-tuning in the serving pipeline</span><span lang="ru">Fine-tuning в serving-пайплайне</span></td><td><span lang="en">LoRA adapters in vLLM</span><span lang="ru">LoRA-адаптеры в vLLM</span></td></tr>
               <tr><td>15</td><td><span lang="en">Agentic workloads &amp; PD disaggregation</span><span lang="ru">Агентные нагрузки и PD-дезагрегация</span></td><td><span lang="en">Agent trace replay + PD-split planner</span><span lang="ru">Реплей агентных трейсов + PD-split</span></td></tr>
-              <tr><td>16</td><td><span lang="en">Best practices, cost optimization, trends</span><span lang="ru">Лучшие практики, стоимость, тренды</span></td><td><span lang="en">Project defenses, final review</span><span lang="ru">Защиты проектов, финал</span></td></tr>
+              <tr><td>16</td><td><span lang="en">Best practices, cost optimization, trends</span><span lang="ru">Лучшие практики, стоимость, тренды</span></td><td><span lang="en">Course review</span><span lang="ru">Итоговый обзор курса</span></td></tr>
             </tbody>
           </table>
-          <aside class="slide-notes">The second half scales out. Topics 10–12 include hands-on multi-GPU and Kubernetes work; the access model and concrete infrastructure will be finalized before this block. They are covered on the exam but not on the single-GPU leaderboard. We keep all 16 topics: when contact time is tight, the detailed study plan moves the overflow into required guided self-study instead of deleting it. The last session is the defense.</aside>
+          <aside class="slide-notes">The second half scales out. Topics 10–12 include hands-on multi-GPU and Kubernetes work; the access model and concrete infrastructure will be finalized before this block. They are covered on the exam but not on the single-GPU leaderboard. We keep all 16 topics: when contact time is tight, the detailed study plan moves the overflow into required guided self-study instead of deleting it. The last session is the course review.</aside>
         </section>
 
         <!-- ============================================ DIVIDER — Part 04 ============================================ -->
@@ -996,28 +996,28 @@ exec /runtime/.venv/bin/vllm serve \
             <div class="walk-step" data-step="3" data-color="amber">
               <div class="walk-num">03</div>
               <div class="walk-content">
-                <div class="walk-label"><span lang="en">Collect 10 by round 10</span><span lang="ru">Собрать 10 к раунду 10</span></div>
-                <div class="walk-detail"><span lang="en">For example: five top-10% finishes, or four top-10% and two next-10%.</span><span lang="ru">Например: пять финишей в топ-10%, или четыре в топ-10% и два в следующих 10%.</span></div>
+                <div class="walk-label"><span lang="en">Earn 7 Overdrive points</span><span lang="ru">Набрать 7 Overdrive</span></div>
+                <div class="walk-detail"><span lang="en">For example, three +2 bonuses and one +1 bonus.</span><span lang="ru">Например, три бонуса по +2 и один бонус +1.</span></div>
               </div>
-              <div class="walk-state">Σ ≥ 10</div>
+              <div class="walk-state">Σ ≥ 7</div>
             </div>
             <div class="walk-step" data-step="4" data-color="green" data-final="true">
               <div class="walk-num">04</div>
               <div class="walk-content">
-                <div class="walk-label"><span lang="en">Exam waived</span><span lang="ru">Экзамен зачтен</span></div>
-                <div class="walk-detail"><span lang="en">Credited at 40 / 50. The leaderboard still counts its 40%; the defense is still mandatory.</span><span lang="ru">Зачтен как 40 / 50. Лидерборд все еще дает свои 40%; защита все еще обязательна.</span></div>
+                <div class="walk-label"><span lang="en">You may skip the exam</span><span lang="ru">Можно пропустить экзамен</span></div>
+                <div class="walk-detail"><span lang="en">You can skip the talk and all post-tests for 40 / 50 exam points.</span><span lang="ru">Можно пропустить доклад и все post-test и получить за экзамен 40 / 50.</span></div>
               </div>
               <div class="walk-state">40 / 50</div>
             </div>
           </div>
-          <aside class="slide-notes">This is the "automat". Overdrive rewards being consistently at the top, not one lucky round: the maximum is 20 (top 10% in all ten rounds), the threshold is 10. Overdrive never raises the 40% leaderboard component — it only buys the exam waiver. The running Overdrive total of every student is on the public board after each round, so nobody has to guess where they stand.</aside>
+          <aside class="slide-notes">Students can check their Overdrive total on the leaderboard. At seven points, they may skip the entire exam for 40 out of 50 points. Leaderboard course points are calculated separately.</aside>
         </section>
 
         <!-- ============================================ -->
-        <section class="slide" data-type="two-col" data-screen-label="30 The defense">
+        <section class="slide" data-type="two-col" data-screen-label="30 The round journal">
           <div class="slide-header">
-            <h2><span lang="en">The defense: tell the story of your kitchen</span><span lang="ru">Защита: история вашей кухни</span></h2>
-            <span class="slide-kicker"><span lang="en">Mandatory · 10%</span><span lang="ru">Обязательна · 10%</span></span>
+            <h2><span lang="en">The round journal</span><span lang="ru">Журнал раундов</span></h2>
+            <span class="slide-kicker"><span lang="en">Leaderboard</span><span lang="ru">Лидерборд</span></span>
           </div>
           <div class="twocol">
             <div class="twocol-col">
@@ -1043,7 +1043,7 @@ Kept:   yes. Next: FP8 KV cache.</code></pre>
               </div>
             </div>
           </div>
-          <aside class="slide-notes">The defense is the narrative of your engineering solution: from round 1 to round 10, what you changed, what you expected, what the judge measured, what you kept and what you threw away — and how that path got you to your place on the board. The journal is its raw material; write an entry every round, while you still remember why. The numbers in the example entry are invented for illustration.</aside>
+          <aside class="slide-notes">Record what changed in each round, what you expected and what the judge measured. The numbers in this example are illustrative.</aside>
         </section>
 
         <!-- ============================================ DIVIDER — Part 05 ============================================ -->
@@ -1068,13 +1068,13 @@ Kept:   yes. Next: FP8 KV cache.</code></pre>
               <tr><th><span lang="en">Component</span><span lang="ru">Компонент</span></th><th><span lang="en">Weight</span><span lang="ru">Вес</span></th><th><span lang="en">How</span><span lang="ru">Как</span></th></tr>
             </thead>
             <tbody>
-              <tr><td><span lang="en">Final exam</span><span lang="ru">Финальный экзамен</span></td><td>50%</td><td><span lang="en">All 16 topics, including multi-GPU and Kubernetes. Waived with Overdrive ≥ 10.</span><span lang="ru">Все 16 тем, включая мульти-GPU и Kubernetes. Освобождение при Overdrive ≥ 10.</span></td></tr>
+              <tr><td><span lang="en">Final exam</span><span lang="ru">Финальный экзамен</span></td><td>50%</td><td><span lang="en">Paper post-tests. With Overdrive ≥ 7, you may skip the exam for 40 / 50.</span><span lang="ru">Post-test по статьям. При Overdrive ≥ 7 можно пропустить экзамен и получить 40 / 50.</span></td></tr>
               <tr><td><span lang="en">Leaderboard</span><span lang="ru">Лидерборд</span></td><td>40%</td><td><span lang="en">10 rounds × 4%. A round = mark (0–5) × 0.8.</span><span lang="ru">10 раундов × 4%. Раунд = оценка (0–5) × 0.8.</span></td></tr>
-              <tr><td><span lang="en">Project defense</span><span lang="ru">Защита проекта</span></td><td>10%</td><td><span lang="en">Mandatory. The engineering story behind your leaderboard results.</span><span lang="ru">Обязательна. Инженерная история за вашими результатами лидерборда.</span></td></tr>
+              <tr><td><span lang="en">Capstone</span><span lang="ru">Капстоун</span></td><td>10%</td><td><span lang="en">Scores are published on the capstone page.</span><span lang="ru">Баллы опубликованы в ведомости капстоуна.</span></td></tr>
               <tr><td class="cell-good"><span lang="en">Total</span><span lang="ru">Итого</span></td><td class="cell-good">100%</td><td></td></tr>
             </tbody>
           </table>
-          <aside class="slide-notes">Half of the grade is the exam, half is earned in the project track: 40 from the weekly leaderboard, 10 from the defense. Each leaderboard round is 4% (mark × 0.8). The leaderboard is designed so that anybody who clears each round's bar gets full marks — you compete against the bar for the 40%, and against each other only for Overdrive.</aside>
+          <aside class="slide-notes">Half of the grade is the exam, half is earned in the project track: 40 from the weekly leaderboard, 10 from the capstone. Each leaderboard round is 4% (mark × 0.8). The leaderboard is designed so that anybody who clears each round's bar gets full marks — you compete against the bar for the 40%, and against each other only for Overdrive.</aside>
         </section>
 
         <!-- ============================================ TABLE · grade scale ============================================ -->

@@ -1,0 +1,62 @@
+{
+  "schema": "course-ranking-decisions-v1",
+  "decision_date_msk": "2026-12-07",
+  "exam_waiver": {
+    "overdrive": 7,
+    "credited_points": 40,
+    "maximum_points": 50
+  },
+  "overdrive_bands": {
+    "percent_per_band": 10,
+    "bonuses": [
+      2,
+      1
+    ],
+    "basis_by_round": {
+      "2": "passed",
+      "3": "passed",
+      "9": "registered",
+      "10": "registered"
+    },
+    "default_basis": "cleared",
+    "recipient_must_clear_full_credit": true,
+    "ties_share": true
+  },
+  "guaranteed_bonuses": [
+    {
+      "round": 3,
+      "student": "somepatt-study",
+      "minimum": 2
+    },
+    {
+      "round": 4,
+      "student": "somepatt-study",
+      "minimum": 2
+    },
+    {
+      "round": 5,
+      "student": "somepatt-study",
+      "minimum": 2
+    }
+  ],
+  "restored_ranking_entry": {
+    "round": 4,
+    "student": "revlze",
+    "submission": "later_5_december",
+    "measured_at": "2026-12-05T11:19:44+00:00",
+    "S_unrounded": 7258.469799530752,
+    "source": "downloads/round-02-06-revlze-series-results.json"
+  },
+  "recheck_downloads": [
+    {
+      "round": 4,
+      "download": "downloads/round-04-greatdruk-recheck-20261207.json",
+      "sha256": "286e6410adfceb1bcb57eed8ebbb26caee8f8138f08b298f74d8e661dbe541be"
+    },
+    {
+      "round": 5,
+      "download": "downloads/round-05-greatdruk-recheck-20261207.json",
+      "sha256": "5cb49a995ae548c28314bf1465b986adad0e939461fe14acfd5754c61e582e36"
+    }
+  ]
+}
