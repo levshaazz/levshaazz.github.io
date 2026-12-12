@@ -185,72 +185,244 @@
       "round": 2,
       "rows": [
         {
-          "student": "Ar2rito",
-          "mark": 4.96,
-          "points": 3.97,
-          "rank": null,
-          "overdrive": null
+          "final_ranking": {
+            "S_unrounded": 7460.944442454989,
+            "award_S": 2504.5,
+            "appeal": true
+          },
+          "student": "GreatDruk",
+          "mark": 5,
+          "points": 4,
+          "rank": 1,
+          "overdrive": 2
         },
         {
+          "final_ranking": {
+            "S_unrounded": 7195.387017172878,
+            "award_S": 2507,
+            "appeal": true
+          },
+          "student": "revlze",
+          "mark": 5,
+          "points": 4,
+          "rank": 2,
+          "overdrive": 2
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2667.5676181870253,
+            "award_S": 2667.6
+          },
+          "student": "z0sh22",
+          "mark": 5,
+          "points": 4,
+          "rank": 3,
+          "overdrive": 2
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2559.2412375545996,
+            "award_S": 2559.2
+          },
+          "student": "klesov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": 4,
+          "overdrive": 1
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2513.286988785801,
+            "award_S": 2513.3
+          },
+          "student": "leva-b",
+          "mark": 5,
+          "points": 4,
+          "rank": 5,
+          "overdrive": 1
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2510.939591865961,
+            "award_S": 2510.9
+          },
+          "student": "shishechka-6",
+          "mark": 5,
+          "points": 4,
+          "rank": 6,
+          "overdrive": 1
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2509.4539593704444,
+            "award_S": 2509.5
+          },
+          "student": "osmanof",
+          "mark": 5,
+          "points": 4,
+          "rank": 7,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2504.7283819208824,
+            "award_S": 2504.7
+          },
+          "student": "ext11n7",
+          "mark": 5,
+          "points": 4,
+          "rank": 8,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2501.953564956792,
+            "award_S": 2502
+          },
+          "student": "RenRGaming",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 9,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2493.2202628327886,
+            "award_S": 2493.2
+          },
           "student": "Arinapakalova",
           "mark": 4.98,
           "points": 3.98,
-          "rank": null,
-          "overdrive": null
+          "rank": 10,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2491.6344808980307,
+            "award_S": 2491.6
+          },
+          "student": "SannyKary",
+          "mark": 4.97,
+          "points": 3.98,
+          "rank": 11,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2491.3221697524386,
+            "award_S": 2491.3
+          },
+          "student": "mishin-mikhail",
+          "mark": 4.97,
+          "points": 3.98,
+          "rank": 12,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2490.733756104815,
+            "award_S": 2490.7
+          },
+          "student": "savov-labs",
+          "mark": 4.97,
+          "points": 3.98,
+          "rank": 13,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2489.554522881554,
+            "award_S": 2489.6
+          },
+          "student": "pixel4lex",
+          "mark": 4.97,
+          "points": 3.98,
+          "rank": 14,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2489.3928888787323,
+            "award_S": 2489.4
+          },
+          "student": "Relator-001",
+          "mark": 4.97,
+          "points": 3.98,
+          "rank": 15,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2489.037554959748,
+            "award_S": 2489
+          },
+          "student": "Impuls3gg",
+          "mark": 4.97,
+          "points": 3.98,
+          "rank": 16,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2488.615082430387,
+            "award_S": 2488.6
+          },
+          "student": "Frill13",
+          "mark": 4.97,
+          "points": 3.98,
+          "rank": 17,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2488.524334439991,
+            "award_S": 2488.5
+          },
+          "student": "zv3zdochka",
+          "mark": 4.97,
+          "points": 3.98,
+          "rank": 18,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2485.305493898084,
+            "award_S": 2485.3
+          },
+          "student": "dh-lakpazhap",
+          "mark": 4.96,
+          "points": 3.97,
+          "rank": 19,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2484.2230209061345,
+            "award_S": 2484.2
+          },
+          "student": "Ar2rito",
+          "mark": 4.96,
+          "points": 3.97,
+          "rank": 20,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2481.556047019692,
+            "award_S": 2481.6
+          },
+          "student": "somepatt-study",
+          "mark": 4.95,
+          "points": 3.96,
+          "rank": 21,
+          "overdrive": 0
         },
         {
           "student": "Corbonat",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "dh-lakpazhap",
-          "mark": 4.96,
-          "points": 3.97,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "ext11n7",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "Frill13",
-          "mark": 4.97,
-          "points": 3.98,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "future_ranking": {
-            "S_unrounded": 7460.944442454989,
-            "award_S": 2504.5,
-            "measured_at": "2026-12-05T13:16:37+00:00"
-          },
-          "student": "GreatDruk",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "Impuls3gg",
-          "mark": 4.97,
-          "points": 3.98,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "klesov-labs",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "KsAKarpeeva73",
@@ -260,114 +432,18 @@
           "overdrive": null
         },
         {
-          "student": "leva-b",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
           "student": "LLM-erving-mastery",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "milterr-llm-serving",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "mishin-mikhail",
-          "mark": 4.97,
-          "points": 3.98,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "osmanof",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "pixel4lex",
-          "mark": 4.97,
-          "points": 3.98,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "Relator-001",
-          "mark": 4.97,
-          "points": 3.98,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "RenRGaming",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "future_ranking": {
-            "S_unrounded": 7195.387017172878,
-            "award_S": 2507,
-            "measured_at": "2026-12-05T11:07:26+00:00"
-          },
-          "student": "revlze",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "SannyKary",
-          "mark": 4.97,
-          "points": 3.98,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "savov-labs",
-          "mark": 4.97,
-          "points": 3.98,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "shishechka-6",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "somepatt-study",
-          "mark": 4.95,
-          "points": 3.96,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "z0sh22",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "zv3zdochka",
-          "mark": 4.97,
-          "points": 3.98,
-          "rank": null,
-          "overdrive": null
+          "overdrive": 0
         }
       ]
     },
@@ -375,72 +451,244 @@
       "round": 3,
       "rows": [
         {
+          "final_ranking": {
+            "S_unrounded": 7839.786735849388,
+            "award_S": 2563.6,
+            "appeal": true
+          },
+          "student": "GreatDruk",
+          "mark": 5,
+          "points": 4,
+          "rank": 1,
+          "overdrive": 2
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 6365.297218983572,
+            "award_S": 6365.3
+          },
+          "overdrive_floor": 2,
+          "student": "somepatt-study",
+          "mark": 5,
+          "points": 4,
+          "rank": 2,
+          "overdrive": 2
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 3856.3490276166654,
+            "award_S": 3856.3
+          },
+          "student": "RenRGaming",
+          "mark": 5,
+          "points": 4,
+          "rank": 3,
+          "overdrive": 2
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2658.9460167517504,
+            "award_S": 2658.9
+          },
+          "student": "z0sh22",
+          "mark": 5,
+          "points": 4,
+          "rank": 4,
+          "overdrive": 1
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2563.5350347128087,
+            "award_S": 2563.5
+          },
           "student": "Ar2rito",
           "mark": 5,
           "points": 4,
-          "rank": null,
-          "overdrive": null
+          "rank": 5,
+          "overdrive": 1
         },
         {
+          "final_ranking": {
+            "S_unrounded": 2562.752772332907,
+            "award_S": 2562.8
+          },
+          "student": "osmanof",
+          "mark": 5,
+          "points": 4,
+          "rank": 6,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2561.0262876432953,
+            "award_S": 2561
+          },
+          "student": "SannyKary",
+          "mark": 5,
+          "points": 4,
+          "rank": 7,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2560.490995063252,
+            "award_S": 2560.5
+          },
+          "student": "ext11n7",
+          "mark": 5,
+          "points": 4,
+          "rank": 8,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2560.0468626570105,
+            "award_S": 2560
+          },
+          "student": "revlze",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 9,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2559.8313749151525,
+            "award_S": 2559.8
+          },
+          "student": "Frill13",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 10,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2559.2091722835007,
+            "award_S": 2559.2
+          },
+          "student": "shishechka-6",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 11,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2558.872321160241,
+            "award_S": 2558.9
+          },
+          "student": "klesov-labs",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 12,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2558.616403234373,
+            "award_S": 2558.6
+          },
+          "student": "zv3zdochka",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 13,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2558.461094564465,
+            "award_S": 2558.5
+          },
+          "student": "mishin-mikhail",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 14,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2558.354627880975,
+            "award_S": 2558.4
+          },
+          "student": "Impuls3gg",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 15,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2558.1496538318474,
+            "award_S": 2558.1
+          },
+          "student": "Relator-001",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 16,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2557.9696666301575,
+            "award_S": 2558
+          },
+          "student": "dh-lakpazhap",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 17,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2556.291563085087,
+            "award_S": 2556.3
+          },
+          "student": "pixel4lex",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 18,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2556.116291485972,
+            "award_S": 2556.1
+          },
+          "student": "savov-labs",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 19,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2555.7670346884124,
+            "award_S": 2555.8
+          },
+          "student": "leva-b",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 20,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2485.0086970471552,
+            "award_S": 2485
+          },
           "student": "Arinapakalova",
           "mark": 4.85,
           "points": 3.88,
-          "rank": null,
-          "overdrive": null
+          "rank": 21,
+          "overdrive": 0
         },
         {
           "student": "Corbonat",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "dh-lakpazhap",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "ext11n7",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "Frill13",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "future_ranking": {
-            "S_unrounded": 7839.786735849388,
-            "award_S": 2563.6,
-            "measured_at": "2026-12-07T04:56:52+00:00"
-          },
-          "student": "GreatDruk",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "Impuls3gg",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "klesov-labs",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "KsAKarpeeva73",
@@ -450,110 +698,18 @@
           "overdrive": null
         },
         {
-          "student": "leva-b",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
-        },
-        {
           "student": "LLM-erving-mastery",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "milterr-llm-serving",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "mishin-mikhail",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "osmanof",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "pixel4lex",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "Relator-001",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "RenRGaming",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "revlze",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "SannyKary",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "savov-labs",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "shishechka-6",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "overdrive_floor": 2,
-          "student": "somepatt-study",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": 2
-        },
-        {
-          "student": "z0sh22",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "zv3zdochka",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
+          "overdrive": 0
         }
       ]
     },
@@ -561,183 +717,271 @@
       "round": 4,
       "rows": [
         {
+          "final_ranking": {
+            "S_unrounded": 7258.469799530752,
+            "award_S": 2624.8,
+            "appeal": true
+          },
+          "student": "revlze",
+          "mark": 5,
+          "points": 4,
+          "rank": 1,
+          "overdrive": 2
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 6339.686801491064,
+            "award_S": 6339.7
+          },
+          "overdrive_floor": 2,
+          "student": "somepatt-study",
+          "mark": 5,
+          "points": 4,
+          "rank": 2,
+          "overdrive": 2
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2658.9224830746757,
+            "award_S": 2658.9
+          },
+          "student": "z0sh22",
+          "mark": 5,
+          "points": 4,
+          "rank": 3,
+          "overdrive": 1
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2640.507151287419,
+            "award_S": 2640.5
+          },
+          "student": "osmanof",
+          "mark": 5,
+          "points": 4,
+          "rank": 4,
+          "overdrive": 1
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2634.4484353275925,
+            "award_S": 2634.4
+          },
+          "student": "RenRGaming",
+          "mark": 5,
+          "points": 4,
+          "rank": 5,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2633.8197964173632,
+            "award_S": 2633.8
+          },
+          "student": "GreatDruk",
+          "mark": 5,
+          "points": 4,
+          "rank": 6,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2633.2219667168206,
+            "award_S": 2633.2
+          },
+          "student": "shishechka-6",
+          "mark": 5,
+          "points": 4,
+          "rank": 7,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2630.045383828956,
+            "award_S": 2630
+          },
+          "student": "savov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": 8,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2629.6220922406324,
+            "award_S": 2629.6
+          },
+          "student": "milterr-llm-serving",
+          "mark": 5,
+          "points": 4,
+          "rank": 9,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2628.604186445727,
+            "award_S": 2628.6
+          },
+          "student": "mishin-mikhail",
+          "mark": 5,
+          "points": 4,
+          "rank": 10,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2627.5794184001365,
+            "award_S": 2627.6
+          },
+          "student": "Frill13",
+          "mark": 5,
+          "points": 4,
+          "rank": 11,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2627.0268290027034,
+            "award_S": 2627
+          },
+          "student": "klesov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": 12,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2626.4097122688227,
+            "award_S": 2626.4
+          },
+          "student": "leva-b",
+          "mark": 5,
+          "points": 4,
+          "rank": 13,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2626.276390938319,
+            "award_S": 2626.3
+          },
+          "student": "Impuls3gg",
+          "mark": 5,
+          "points": 4,
+          "rank": 14,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2625.7029116029103,
+            "award_S": 2625.7
+          },
+          "student": "zv3zdochka",
+          "mark": 5,
+          "points": 4,
+          "rank": 15,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2625.459582396956,
+            "award_S": 2625.5
+          },
+          "student": "pixel4lex",
+          "mark": 5,
+          "points": 4,
+          "rank": 16,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2625.001131733089,
+            "award_S": 2625
+          },
+          "student": "Relator-001",
+          "mark": 5,
+          "points": 4,
+          "rank": 17,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2624.3015657503997,
+            "award_S": 2624.3
+          },
           "student": "Ar2rito",
           "mark": 5,
           "points": 4,
-          "rank": null,
-          "overdrive": null
+          "rank": 18,
+          "overdrive": 0
         },
         {
+          "final_ranking": {
+            "S_unrounded": 2623.608197597347,
+            "award_S": 2623.6
+          },
+          "student": "LLM-erving-mastery",
+          "mark": 5,
+          "points": 4,
+          "rank": 19,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2622.6657706425344,
+            "award_S": 2622.7
+          },
+          "student": "ext11n7",
+          "mark": 5,
+          "points": 4,
+          "rank": 20,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2620.8970383820883,
+            "award_S": 2620.9
+          },
+          "student": "dh-lakpazhap",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 21,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2505.5170723824654,
+            "award_S": 2505.5
+          },
+          "student": "SannyKary",
+          "mark": 4.77,
+          "points": 3.82,
+          "rank": 22,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2503.160458680186,
+            "award_S": 2503.2
+          },
           "student": "Arinapakalova",
           "mark": 4.77,
           "points": 3.82,
-          "rank": null,
-          "overdrive": null
+          "rank": 23,
+          "overdrive": 0
         },
         {
           "student": "Corbonat",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "dh-lakpazhap",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "ext11n7",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "Frill13",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "GreatDruk",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "Impuls3gg",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "klesov-labs",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "KsAKarpeeva73",
           "mark": null,
           "points": null,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "leva-b",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "LLM-erving-mastery",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "milterr-llm-serving",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "mishin-mikhail",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "osmanof",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "pixel4lex",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "Relator-001",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "RenRGaming",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "future_ranking": {
-            "S_unrounded": 7258.469799530752,
-            "award_S": 2624.8,
-            "measured_at": "2026-12-05T11:19:44+00:00"
-          },
-          "student": "revlze",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "SannyKary",
-          "mark": 4.77,
-          "points": 3.82,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "savov-labs",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "shishechka-6",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "overdrive_floor": 2,
-          "student": "somepatt-study",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": 2
-        },
-        {
-          "student": "z0sh22",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "zv3zdochka",
-          "mark": 5,
-          "points": 4,
           "rank": null,
           "overdrive": null
         }
@@ -747,67 +991,243 @@
       "round": 5,
       "rows": [
         {
+          "final_ranking": {
+            "S_unrounded": 6290.1297690906185,
+            "award_S": 6290.1
+          },
+          "overdrive_floor": 2,
+          "student": "somepatt-study",
+          "mark": 5,
+          "points": 4,
+          "rank": 1,
+          "overdrive": 2
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2686.315845298166,
+            "award_S": 2686.3
+          },
+          "student": "Impuls3gg",
+          "mark": 5,
+          "points": 4,
+          "rank": 2,
+          "overdrive": 1
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2684.065554061599,
+            "award_S": 2684.1
+          },
+          "student": "zv3zdochka",
+          "mark": 5,
+          "points": 4,
+          "rank": 3,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2673.602109177804,
+            "award_S": 2673.6
+          },
           "student": "Ar2rito",
           "mark": 5,
           "points": 4,
-          "rank": null,
-          "overdrive": null
+          "rank": 4,
+          "overdrive": 0
         },
         {
+          "final_ranking": {
+            "S_unrounded": 2673.2574608518353,
+            "award_S": 2673.3
+          },
+          "student": "mishin-mikhail",
+          "mark": 5,
+          "points": 4,
+          "rank": 5,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2672.9374691339112,
+            "award_S": 2672.9
+          },
+          "student": "klesov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": 6,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2671.808086670897,
+            "award_S": 2671.8
+          },
+          "student": "dh-lakpazhap",
+          "mark": 5,
+          "points": 4,
+          "rank": 7,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2671.8049505905183,
+            "award_S": 2671.8
+          },
+          "student": "shishechka-6",
+          "mark": 5,
+          "points": 4,
+          "rank": 8,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2671.7715647861814,
+            "award_S": 2671.8
+          },
+          "student": "LLM-erving-mastery",
+          "mark": 5,
+          "points": 4,
+          "rank": 9,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2671.679227115411,
+            "award_S": 2671.7
+          },
+          "student": "GreatDruk",
+          "mark": 5,
+          "points": 4,
+          "rank": 10,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2671.6285298671296,
+            "award_S": 2671.6
+          },
+          "student": "Frill13",
+          "mark": 5,
+          "points": 4,
+          "rank": 11,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2670.7049109926015,
+            "award_S": 2670.7
+          },
+          "student": "pixel4lex",
+          "mark": 5,
+          "points": 4,
+          "rank": 12,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2670.5776669477336,
+            "award_S": 2670.6
+          },
+          "student": "leva-b",
+          "mark": 5,
+          "points": 4,
+          "rank": 13,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2670.3935560137948,
+            "award_S": 2670.4
+          },
+          "student": "osmanof",
+          "mark": 5,
+          "points": 4,
+          "rank": 14,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2669.023173559945,
+            "award_S": 2669
+          },
+          "student": "SannyKary",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 15,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2668.064140458396,
+            "award_S": 2668.1
+          },
+          "student": "savov-labs",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 16,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2665.998522505217,
+            "award_S": 2666
+          },
+          "student": "Relator-001",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 17,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2665.6990078776707,
+            "award_S": 2665.7
+          },
+          "student": "revlze",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 18,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2664.484688546737,
+            "award_S": 2664.5
+          },
+          "student": "z0sh22",
+          "mark": 4.99,
+          "points": 3.99,
+          "rank": 19,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2625.998888080496,
+            "award_S": 2626
+          },
+          "student": "ext11n7",
+          "mark": 4.91,
+          "points": 3.93,
+          "rank": 20,
+          "overdrive": 0
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 2513.0145612789433,
+            "award_S": 2513
+          },
           "student": "Arinapakalova",
           "mark": 4.7,
           "points": 3.76,
-          "rank": null,
-          "overdrive": null
+          "rank": 21,
+          "overdrive": 0
         },
         {
           "student": "Corbonat",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "dh-lakpazhap",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "ext11n7",
-          "mark": 4.91,
-          "points": 3.93,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "Frill13",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "GreatDruk",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "Impuls3gg",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "klesov-labs",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "KsAKarpeeva73",
@@ -817,110 +1237,18 @@
           "overdrive": null
         },
         {
-          "student": "leva-b",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "LLM-erving-mastery",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
           "student": "milterr-llm-serving",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "mishin-mikhail",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "osmanof",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "pixel4lex",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "Relator-001",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "RenRGaming",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "revlze",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "SannyKary",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "savov-labs",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "shishechka-6",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "overdrive_floor": 2,
-          "student": "somepatt-study",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": 2
-        },
-        {
-          "student": "z0sh22",
-          "mark": 4.99,
-          "points": 3.99,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "zv3zdochka",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
+          "overdrive": 0
         }
       ]
     },
@@ -1433,67 +1761,112 @@
       "round": 9,
       "rows": [
         {
+          "final_ranking": {
+            "S_unrounded": 31.983333333333334,
+            "award_S": 31.9833
+          },
+          "student": "revlze",
+          "mark": 5,
+          "points": 4,
+          "rank": 1,
+          "overdrive": 2
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 27.483333333333334,
+            "award_S": 27.4833
+          },
+          "student": "GreatDruk",
+          "mark": 5,
+          "points": 4,
+          "rank": 2,
+          "overdrive": 2
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 23.483333333333334,
+            "award_S": 23.4833
+          },
+          "student": "somepatt-study",
+          "mark": 5,
+          "points": 4,
+          "rank": 3,
+          "overdrive": 2
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 14.65,
+            "award_S": 14.65
+          },
+          "student": "klesov-labs",
+          "mark": 5,
+          "points": 4,
+          "rank": 4,
+          "overdrive": 1
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 12.8,
+            "award_S": 12.8
+          },
+          "student": "milterr-llm-serving",
+          "mark": 5,
+          "points": 4,
+          "rank": 5,
+          "overdrive": 1
+        },
+        {
+          "final_ranking": {
+            "S_unrounded": 8.283333333333333,
+            "award_S": 8.2833
+          },
+          "student": "Impuls3gg",
+          "mark": 3.45,
+          "points": 2.76,
+          "rank": 6,
+          "overdrive": 0
+        },
+        {
           "student": "Ar2rito",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "Arinapakalova",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "Corbonat",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "dh-lakpazhap",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "ext11n7",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "Frill13",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "GreatDruk",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "Impuls3gg",
-          "mark": 3.45,
-          "points": 2.76,
-          "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "klesov-labs",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "KsAKarpeeva73",
@@ -1507,105 +1880,84 @@
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "LLM-erving-mastery",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "milterr-llm-serving",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "mishin-mikhail",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "osmanof",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "pixel4lex",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "Relator-001",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "RenRGaming",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "revlze",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "SannyKary",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "savov-labs",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "shishechka-6",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
-        },
-        {
-          "student": "somepatt-study",
-          "mark": 5,
-          "points": 4,
-          "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "z0sh22",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
+          "overdrive": 0
         },
         {
           "student": "zv3zdochka",
           "mark": 0,
           "points": 0,
           "rank": null,
-          "overdrive": null
+          "overdrive": 0
         }
       ]
     }
@@ -1616,7 +1968,7 @@
       "points": 31.96,
       "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0,
+      "overdrive": 1,
       "exam_waiver_earned": false
     },
     {
@@ -1664,15 +2016,15 @@
       "points": 36,
       "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 2,
-      "exam_waiver_earned": false
+      "overdrive": 8,
+      "exam_waiver_earned": true
     },
     {
       "student": "Impuls3gg",
       "points": 34.73,
       "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 1,
+      "overdrive": 2,
       "exam_waiver_earned": false
     },
     {
@@ -1680,7 +2032,7 @@
       "points": 35.99,
       "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0,
+      "overdrive": 2,
       "exam_waiver_earned": false
     },
     {
@@ -1696,7 +2048,7 @@
       "points": 31.99,
       "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0,
+      "overdrive": 1,
       "exam_waiver_earned": false
     },
     {
@@ -1712,7 +2064,7 @@
       "points": 24,
       "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 2,
+      "overdrive": 3,
       "exam_waiver_earned": false
     },
     {
@@ -1728,7 +2080,7 @@
       "points": 32,
       "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0,
+      "overdrive": 1,
       "exam_waiver_earned": false
     },
     {
@@ -1752,7 +2104,7 @@
       "points": 23.99,
       "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0,
+      "overdrive": 2,
       "exam_waiver_earned": false
     },
     {
@@ -1760,8 +2112,8 @@
       "points": 35.98,
       "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 1,
-      "exam_waiver_earned": false
+      "overdrive": 7,
+      "exam_waiver_earned": true
     },
     {
       "student": "SannyKary",
@@ -1784,7 +2136,7 @@
       "points": 31.99,
       "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0,
+      "overdrive": 1,
       "exam_waiver_earned": false
     },
     {
@@ -1792,7 +2144,7 @@
       "points": 35.96,
       "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 8,
+      "overdrive": 10,
       "exam_waiver_earned": true
     },
     {
@@ -1800,7 +2152,7 @@
       "points": 31.99,
       "capstone_points": 10,
       "graded_rounds": 9,
-      "overdrive": 0,
+      "overdrive": 4,
       "exam_waiver_earned": false
     },
     {

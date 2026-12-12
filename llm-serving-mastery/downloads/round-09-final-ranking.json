@@ -1,0 +1,188 @@
+{
+  "schema": "course-final-ranking-v1",
+  "round": 9,
+  "reviewed_at": "2026-12-12T15:06:13.947Z",
+  "registered": 25,
+  "band": {
+    "basis": "registered",
+    "count": 25,
+    "size": 3
+  },
+  "awards": [
+    {
+      "student": "Ar2rito",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "Arinapakalova",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "Corbonat",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "dh-lakpazhap",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "ext11n7",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "Frill13",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "GreatDruk",
+      "S_unrounded": 27.483333333333334,
+      "rank": 2,
+      "band_overdrive": 2,
+      "overdrive": 2
+    },
+    {
+      "student": "Impuls3gg",
+      "S_unrounded": 8.283333333333333,
+      "rank": 6,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "klesov-labs",
+      "S_unrounded": 14.65,
+      "rank": 4,
+      "band_overdrive": 1,
+      "overdrive": 1
+    },
+    {
+      "student": "KsAKarpeeva73",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": null
+    },
+    {
+      "student": "leva-b",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "LLM-erving-mastery",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "milterr-llm-serving",
+      "S_unrounded": 12.8,
+      "rank": 5,
+      "band_overdrive": 1,
+      "overdrive": 1
+    },
+    {
+      "student": "mishin-mikhail",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "osmanof",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "pixel4lex",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "Relator-001",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "RenRGaming",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "revlze",
+      "S_unrounded": 31.983333333333334,
+      "rank": 1,
+      "band_overdrive": 2,
+      "overdrive": 2
+    },
+    {
+      "student": "SannyKary",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "savov-labs",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "shishechka-6",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "somepatt-study",
+      "S_unrounded": 23.483333333333334,
+      "rank": 3,
+      "band_overdrive": 2,
+      "overdrive": 2
+    },
+    {
+      "student": "z0sh22",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "zv3zdochka",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    }
+  ]
+}

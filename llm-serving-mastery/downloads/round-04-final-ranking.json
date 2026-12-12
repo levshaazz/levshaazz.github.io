@@ -1,0 +1,188 @@
+{
+  "schema": "course-final-ranking-v1",
+  "round": 4,
+  "reviewed_at": "2026-12-12T15:07:03.193Z",
+  "registered": 25,
+  "band": {
+    "basis": "cleared",
+    "count": 19,
+    "size": 2
+  },
+  "awards": [
+    {
+      "student": "Ar2rito",
+      "S_unrounded": 2624.3015657503997,
+      "rank": 18,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "Arinapakalova",
+      "S_unrounded": 2503.160458680186,
+      "rank": 23,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "Corbonat",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "dh-lakpazhap",
+      "S_unrounded": 2620.8970383820883,
+      "rank": 21,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "ext11n7",
+      "S_unrounded": 2622.6657706425344,
+      "rank": 20,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "Frill13",
+      "S_unrounded": 2627.5794184001365,
+      "rank": 11,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "GreatDruk",
+      "S_unrounded": 2633.8197964173632,
+      "rank": 6,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "Impuls3gg",
+      "S_unrounded": 2626.276390938319,
+      "rank": 14,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "klesov-labs",
+      "S_unrounded": 2627.0268290027034,
+      "rank": 12,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "KsAKarpeeva73",
+      "S_unrounded": null,
+      "rank": null,
+      "band_overdrive": 0,
+      "overdrive": null
+    },
+    {
+      "student": "leva-b",
+      "S_unrounded": 2626.4097122688227,
+      "rank": 13,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "LLM-erving-mastery",
+      "S_unrounded": 2623.608197597347,
+      "rank": 19,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "milterr-llm-serving",
+      "S_unrounded": 2629.6220922406324,
+      "rank": 9,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "mishin-mikhail",
+      "S_unrounded": 2628.604186445727,
+      "rank": 10,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "osmanof",
+      "S_unrounded": 2640.507151287419,
+      "rank": 4,
+      "band_overdrive": 1,
+      "overdrive": 1
+    },
+    {
+      "student": "pixel4lex",
+      "S_unrounded": 2625.459582396956,
+      "rank": 16,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "Relator-001",
+      "S_unrounded": 2625.001131733089,
+      "rank": 17,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "RenRGaming",
+      "S_unrounded": 2634.4484353275925,
+      "rank": 5,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "revlze",
+      "S_unrounded": 7258.469799530752,
+      "rank": 1,
+      "band_overdrive": 2,
+      "overdrive": 2
+    },
+    {
+      "student": "SannyKary",
+      "S_unrounded": 2505.5170723824654,
+      "rank": 22,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "savov-labs",
+      "S_unrounded": 2630.045383828956,
+      "rank": 8,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "shishechka-6",
+      "S_unrounded": 2633.2219667168206,
+      "rank": 7,
+      "band_overdrive": 0,
+      "overdrive": 0
+    },
+    {
+      "student": "somepatt-study",
+      "S_unrounded": 6339.686801491064,
+      "rank": 2,
+      "band_overdrive": 2,
+      "overdrive": 2
+    },
+    {
+      "student": "z0sh22",
+      "S_unrounded": 2658.9224830746757,
+      "rank": 3,
+      "band_overdrive": 1,
+      "overdrive": 1
+    },
+    {
+      "student": "zv3zdochka",
+      "S_unrounded": 2625.7029116029103,
+      "rank": 15,
+      "band_overdrive": 0,
+      "overdrive": 0
+    }
+  ]
+}
