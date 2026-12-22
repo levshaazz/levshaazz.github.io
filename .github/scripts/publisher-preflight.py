@@ -14,7 +14,7 @@ import urllib.error
 import urllib.request
 
 COOLDOWN = 24 * 60 * 60
-SOURCE_API = "https://api.github.com/repos/levshaazz/llm-serving-mastery/commits/main"
+SOURCE_API = "https://api.github.com/repos/levshaazz/llm-serving-mastery/git/ref/heads/main"
 SHA = re.compile(r"[0-9a-f]{40}")
 
 
@@ -57,7 +57,9 @@ def source_head(token, opener=urllib.request.urlopen):
             body = response.read(1024 * 1024 + 1)
             if len(body) > 1024 * 1024:
                 raise PublisherError("Private-source metadata exceeds its size limit")
-        sha = json.loads(body)["sha"]
+        # The ref endpoint answers with a few hundred bytes whatever the head commit changed;
+        # a commit payload with hundreds of file patches used to exceed the size limit below.
+        sha = json.loads(body)["object"]["sha"]
         if not isinstance(sha, str) or not SHA.fullmatch(sha):
             raise ValueError()
         return sha
